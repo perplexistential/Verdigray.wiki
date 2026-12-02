@@ -29,7 +29,7 @@ begin_material
 end_material
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/stipple.ray"><code>stipple.ray</code></a>, <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/stipple_copper.ray"><code>stipple_copper.ray</code></a>. It also takes `ink_color`, `paper_color` and `paper_mix`, as in [Copper colours](Feature-Copper-colours).
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/stipple.ray"><code>stipple.ray</code></a>, <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/stipple_copper.ray"><code>stipple_copper.ray</code></a>. It also takes `ink_color`, `paper_color` and `paper_mix`, as in [Copper colours](Feature-Copper-colours).
 
 ---
 [← Subsurface scattering](Feature-Subsurface-scattering) · [All features](Features) · [Path tracing and filmic tone →](Feature-Path-tracing-and-filmic-tone)

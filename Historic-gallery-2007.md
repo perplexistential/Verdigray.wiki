@@ -2,7 +2,7 @@
 
 Renders from the 2007 Advanced Computer Graphics course project, plus the experiments that led there. Click a topic. The `.ray` file named in each caption is the scene it came from where that could be told; the scene files were edited between renders, so a current scene may not reproduce an old image exactly.
 
-Back to the [Home](Home). The project: [Verdigray on GitHub](https://github.com/ThatsAMorais/Verdigray).
+Back to the [Home](Home). The project: [Verdigray on GitHub](https://github.com/perplexistential/Verdigray).
 
 ## [Early versions (assignments 1-2)](Historic-Early-versions)
 
@@ -26,7 +26,7 @@ Each pixel is split into `n x n` jittered samples (`n` is the `n` value of the v
 
 <a href="Historic-Textures-and-tone-shading"><img src="images/historic/texture_sphere_tex.png" height="160" alt="Texture-mapped spheres and tone shading"></a>
 
-Spheres sample a `.ppm` texture (`texture "sphere_tex.ppm"` in the material block); the world-map texture is in [`scenes/`](https://github.com/ThatsAMorais/Verdigray/tree/main/scenes). (22 images)
+Spheres sample a `.ppm` texture (`texture "sphere_tex.ppm"` in the material block); the world-map texture is in [`scenes/`](https://github.com/perplexistential/Verdigray/tree/main/scenes). (22 images)
 
 ## [Silhouette edges](Historic-Silhouette-edges)
 
@@ -38,7 +38,7 @@ Edge lines on spheres and polygons (`edge_color` in the material block): the fir
 
 <a href="Historic-Copperplate-engravings"><img src="images/historic/cp_test.png" height="160" alt="Ray-traced copperplate engravings"></a>
 
-The final project: hatching lines from stacked 'lamina' planes, line thickness driven by the ray-traced colour (`hf`, `hb`), see the [paper](https://github.com/ThatsAMorais/Verdigray/blob/main/docs/final-paper-ray_traced_copperplate_engravings.pdf) and the [slides](https://github.com/ThatsAMorais/Verdigray/blob/main/docs/presentation/NPR_final_pres.ppt), after Leister's [Computer Generated Copper Plates](https://github.com/ThatsAMorais/Verdigray/blob/main/docs/references/Leister_Computer_Generated_Copper_Plates.pdf). (31 images)
+The final project: hatching lines from stacked 'lamina' planes, line thickness driven by the ray-traced colour (`hf`, `hb`), see the [paper](https://github.com/perplexistential/Verdigray/blob/main/docs/final-paper-ray_traced_copperplate_engravings.pdf) and the [slides](https://github.com/perplexistential/Verdigray/blob/main/docs/presentation/NPR_final_pres.ppt), after Leister's [Computer Generated Copper Plates](https://github.com/perplexistential/Verdigray/blob/main/docs/references/Leister_Computer_Generated_Copper_Plates.pdf). (31 images)
 
 ## [The desert scene](Historic-Desert-scene)
 

@@ -26,7 +26,7 @@ begin_material
 end_material
 ```
 
-Source: ass3_original.ray with the `blur` line added (<a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/a4_refract_tex.ray"><code>a4_refract_tex.ray</code></a> uses it too).
+Source: ass3_original.ray with the `blur` line added (<a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/a4_refract_tex.ray"><code>a4_refract_tex.ray</code></a> uses it too).
 
 ---
 [← Image textures](Feature-Image-textures) · [All features](Features) · [Tone shading →](Feature-Tone-shading)

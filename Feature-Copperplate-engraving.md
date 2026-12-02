@@ -38,7 +38,7 @@ begin_material
 end_material
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/ass4_refract.ray"><code>ass4_refract.ray</code></a>, <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/desert_1.ray"><code>desert_1.ray</code></a>. Details: [Copperplate engraving (Leister)](Copperplate-engraving-Leister), the [Historic engravings](Historic-Copperplate-engravings), the [final paper](https://github.com/ThatsAMorais/Verdigray/blob/main/docs/final-paper-ray_traced_copperplate_engravings.pdf) and the [slides](https://github.com/ThatsAMorais/Verdigray/blob/main/docs/presentation/NPR_final_pres.ppt).
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/ass4_refract.ray"><code>ass4_refract.ray</code></a>, <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/desert_1.ray"><code>desert_1.ray</code></a>. Details: [Copperplate engraving (Leister)](Copperplate-engraving-Leister), the [Historic engravings](Historic-Copperplate-engravings), the [final paper](https://github.com/perplexistential/Verdigray/blob/main/docs/final-paper-ray_traced_copperplate_engravings.pdf) and the [slides](https://github.com/perplexistential/Verdigray/blob/main/docs/presentation/NPR_final_pres.ppt).
 
 *That is the end of the 2007 project. Everything from here on was added in 2026.*
 

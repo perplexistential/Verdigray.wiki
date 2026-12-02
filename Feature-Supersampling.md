@@ -27,7 +27,7 @@ begin_view
 end_view
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/desert.ray"><code>desert.ray</code></a>. More in the [Historic gallery](Historic-Supersampling-and-motion-blur).
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/desert.ray"><code>desert.ray</code></a>. More in the [Historic gallery](Historic-Supersampling-and-motion-blur).
 
 ---
 [← Glossy (blurred) reflection](Feature-Glossy-reflection) · [All features](Features) · [Motion blur →](Feature-Motion-blur)

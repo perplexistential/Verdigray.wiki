@@ -35,7 +35,7 @@ begin_light
 end_light
 ```
 
-Run it with `make movie` or `./movie.py scenes/movie_copper_orbit.ray [--frames N] [--still SECONDS]`. Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/movie_copper_orbit.ray"><code>movie_copper_orbit.ray</code></a>.
+Run it with `make movie` or `./movie.py scenes/movie_copper_orbit.ray [--frames N] [--still SECONDS]`. Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/movie_copper_orbit.ray"><code>movie_copper_orbit.ray</code></a>.
 
 ---
 [← Render the gallery in one command](Feature-Render-the-gallery) · [All features](Features) · [OBJ meshes →](Feature-OBJ-meshes)

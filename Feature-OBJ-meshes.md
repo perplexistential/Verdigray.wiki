@@ -30,7 +30,7 @@ begin_mesh
 end_mesh
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/marble_bust.ray"><code>marble_bust.ray</code></a>.
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/marble_bust.ray"><code>marble_bust.ray</code></a>.
 
 **Credit.** The bust is a marble Roman copy of Praxiteles' Aphrodite (2nd century), in the Usher Gallery, Lincoln, scanned in 2013 and published by Three D Scans ([threedscans.com/lincoln/aphrodite](https://threedscans.com/lincoln/aphrodite/)), an archive started by Oliver Laric. The scan has no per-model licence text, so the model is not in the repo: `make fetch-models` downloads it and thins it to 250,000 triangles.
 

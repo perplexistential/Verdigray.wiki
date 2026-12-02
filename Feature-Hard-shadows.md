@@ -28,7 +28,7 @@ begin_light
 end_light
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/soft_shadows.ray"><code>soft_shadows.ray</code></a> (delete its `radius` line for the hard-shadow version).
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/soft_shadows.ray"><code>soft_shadows.ray</code></a> (delete its `radius` line for the hard-shadow version).
 
 ---
 [← Phong lighting and shading](Feature-Phong-lighting-and-shading) · [All features](Features) · [Mirror reflection →](Feature-Mirror-reflection)

@@ -43,7 +43,7 @@ begin_sphere
 end_sphere
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/part2.ray"><code>part2.ray</code></a>.
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/part2.ray"><code>part2.ray</code></a>.
 
 ---
 [← Spheres and polygons](Feature-Spheres-and-polygons) · [All features](Features) · [Hard shadows →](Feature-Hard-shadows)

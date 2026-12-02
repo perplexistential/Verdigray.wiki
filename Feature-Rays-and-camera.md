@@ -28,7 +28,7 @@ begin_view
 end_view
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/part1.ray"><code>part1.ray</code></a>. Output is a plain-text `.ppm`, converted to PNG with ImageMagick.
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/part1.ray"><code>part1.ray</code></a>. Output is a plain-text `.ppm`, converted to PNG with ImageMagick.
 
 ---
 [← Features](Features) · [All features](Features) · [Spheres and polygons →](Feature-Spheres-and-polygons)

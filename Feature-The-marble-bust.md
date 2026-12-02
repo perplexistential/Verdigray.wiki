@@ -20,7 +20,7 @@ Same mesh, same lights; only the material changes. The engraving is matte (`spec
 
 Each is its own scene; the only difference between them is the material block.
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/marble_bust_hero.ray"><code>marble_bust_hero.ray</code></a>, <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/marble_bust_engraving.ray"><code>marble_bust_engraving.ray</code></a>, <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/marble_bust_stipple.ray"><code>marble_bust_stipple.ray</code></a>. Model credit: see [OBJ meshes](Feature-OBJ-meshes).
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/marble_bust_hero.ray"><code>marble_bust_hero.ray</code></a>, <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/marble_bust_engraving.ray"><code>marble_bust_engraving.ray</code></a>, <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/marble_bust_stipple.ray"><code>marble_bust_stipple.ray</code></a>. Model credit: see [OBJ meshes](Feature-OBJ-meshes).
 
 *End of the story, so far. Back to the [Features](Features) index, or on to the [gallery of 2007 originals](Historic-gallery-2007).*
 

@@ -22,7 +22,7 @@ make gallery-render
 
 Prints one line per scene and the index path. The pictures from the 2026-12-01 run, with their times: [New renders (2026)](New-renders-2026).
 
-Source: [`gallery-render.sh`](https://github.com/ThatsAMorais/Verdigray/blob/main/gallery-render.sh), [`gallery-scenes.txt`](https://github.com/ThatsAMorais/Verdigray/blob/main/gallery-scenes.txt).
+Source: [`gallery-render.sh`](https://github.com/perplexistential/Verdigray/blob/main/gallery-render.sh), [`gallery-scenes.txt`](https://github.com/perplexistential/Verdigray/blob/main/gallery-scenes.txt).
 
 ---
 [← Copper colours](Feature-Copper-colours) · [All features](Features) · [Movies →](Feature-Movies)

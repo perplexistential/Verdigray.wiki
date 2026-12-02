@@ -29,7 +29,7 @@ begin_sphere
 end_sphere
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/ass3_temporal.ray"><code>ass3_temporal.ray</code></a>, <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/ass3_original.ray"><code>ass3_original.ray</code></a>.
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/ass3_temporal.ray"><code>ass3_temporal.ray</code></a>, <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/ass3_original.ray"><code>ass3_original.ray</code></a>.
 
 ---
 [← Supersampling (anti-aliasing)](Feature-Supersampling) · [All features](Features) · [Refraction (glass) →](Feature-Refraction)

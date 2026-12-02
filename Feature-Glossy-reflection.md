@@ -26,7 +26,7 @@ begin_material
 end_material
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/ass3_original.ray"><code>ass3_original.ray</code></a>, <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/a2_poly.ray"><code>a2_poly.ray</code></a>. More in the [Historic gallery](Historic-Reflection-and-refraction).
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/ass3_original.ray"><code>ass3_original.ray</code></a>, <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/a2_poly.ray"><code>a2_poly.ray</code></a>. More in the [Historic gallery](Historic-Reflection-and-refraction).
 
 ---
 [← Mirror reflection](Feature-Mirror-reflection) · [All features](Features) · [Supersampling (anti-aliasing) →](Feature-Supersampling)

@@ -33,7 +33,7 @@ begin_material
 end_material
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/part3.ray"><code>part3.ray</code></a>.
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/part3.ray"><code>part3.ray</code></a>.
 
 ---
 [← Hard shadows](Feature-Hard-shadows) · [All features](Features) · [Glossy (blurred) reflection →](Feature-Glossy-reflection)

@@ -38,7 +38,7 @@ begin_hatch
 end_hatch
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/leister_crosshatch.ray"><code>leister_crosshatch.ray</code></a>. The full check, with a before/after table: [Copperplate engraving (Leister)](Copperplate-engraving-Leister) and [`leister-check.md`](https://github.com/ThatsAMorais/Verdigray/blob/main/docs/notes/leister-check.md).
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/leister_crosshatch.ray"><code>leister_crosshatch.ray</code></a>. The full check, with a before/after table: [Copperplate engraving (Leister)](Copperplate-engraving-Leister) and [`leister-check.md`](https://github.com/perplexistential/Verdigray/blob/main/docs/notes/leister-check.md).
 
 ---
 [← Speed: threads, adaptive sampling, BVH](Feature-Speed) · [All features](Features) · [Copper colours →](Feature-Copper-colours)

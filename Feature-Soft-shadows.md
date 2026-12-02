@@ -25,7 +25,7 @@ begin_light
 end_light
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/soft_shadows.ray"><code>soft_shadows.ray</code></a>, <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/soft_shadows_copper.ray"><code>soft_shadows_copper.ray</code></a>.
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/soft_shadows.ray"><code>soft_shadows.ray</code></a>, <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/soft_shadows_copper.ray"><code>soft_shadows_copper.ray</code></a>.
 
 ---
 [← OBJ meshes](Feature-OBJ-meshes) · [All features](Features) · [Depth of field →](Feature-Depth-of-field)

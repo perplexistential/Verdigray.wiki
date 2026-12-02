@@ -26,7 +26,7 @@ begin_view
 end_view
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/depth_of_field.ray"><code>depth_of_field.ray</code></a>. In a movie, `aperture` and `focus_distance` can be tracks, so a focus pull is an animation.
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/depth_of_field.ray"><code>depth_of_field.ray</code></a>. In a movie, `aperture` and `focus_distance` can be tracks, so a focus pull is an animation.
 
 ---
 [← Soft shadows (area lights)](Feature-Soft-shadows) · [All features](Features) · [Subsurface scattering →](Feature-Subsurface-scattering)

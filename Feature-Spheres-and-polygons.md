@@ -41,7 +41,7 @@ begin_poly
 end_poly
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/pyramid.ray"><code>pyramid.ray</code></a>.
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/pyramid.ray"><code>pyramid.ray</code></a>.
 
 ---
 [← Rays and the camera](Feature-Rays-and-camera) · [All features](Features) · [Phong lighting and shading →](Feature-Phong-lighting-and-shading)

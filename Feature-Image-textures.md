@@ -25,7 +25,7 @@ begin_material
 end_material
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/ass4_texture.ray"><code>ass4_texture.ray</code></a>. More in the [Historic gallery](Historic-Textures-and-tone-shading).
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/ass4_texture.ray"><code>ass4_texture.ray</code></a>. More in the [Historic gallery](Historic-Textures-and-tone-shading).
 
 ---
 [← Refraction (glass)](Feature-Refraction) · [All features](Features) · [Frosted (blurred) refraction →](Feature-Frosted-refraction)

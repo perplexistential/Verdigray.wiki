@@ -27,7 +27,7 @@ begin_material
 end_material
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/tone_shading.ray"><code>tone_shading.ray</code></a>. More in the [Historic gallery](Historic-Silhouette-edges).
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/tone_shading.ray"><code>tone_shading.ray</code></a>. More in the [Historic gallery](Historic-Silhouette-edges).
 
 ---
 [← Tone shading](Feature-Tone-shading) · [All features](Features) · [Copperplate engraving →](Feature-Copperplate-engraving)

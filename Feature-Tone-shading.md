@@ -31,7 +31,7 @@ begin_material
 end_material
 ```
 
-Source: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/tone_shading.ray"><code>tone_shading.ray</code></a>. More in the [Historic gallery](Historic-Textures-and-tone-shading).
+Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/tone_shading.ray"><code>tone_shading.ray</code></a>. More in the [Historic gallery](Historic-Textures-and-tone-shading).
 
 ---
 [← Frosted (blurred) refraction](Feature-Frosted-refraction) · [All features](Features) · [Silhouette edges →](Feature-Silhouette-edges)

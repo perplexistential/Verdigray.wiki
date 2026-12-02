@@ -6,13 +6,13 @@ Back to [Home](Home).
 
 Copperplate engraving draws tone with lines: heavy and close in shadow, thin and open in the light. Wolfgang Leister's paper "Computer Generated Copper Plates" (Computer Graphics Forum 13(1), 1994, pp. 69-77) shows how to get that from a ray tracer. For each pixel, the ray's hit point is run through one or two families of parallel planes (laminae). Each plane gives a sawtooth wave, the sawtooths are combined, and a brightness term shifts them: where the result is above 0.5 you see paper, otherwise ink. The tone is carried by line thickness, not grey.
 
-In the code, hatching is `begin_hatch` / `begin_lamina` in a material (parameters in the [README](https://github.com/ThatsAMorais/Verdigray/blob/main/README.md#copperplate-parameters)). The 2007 course project built it; the final paper is [in the repo](https://github.com/ThatsAMorais/Verdigray/blob/main/docs/final-paper-ray_traced_copperplate_engravings.pdf). The old results are in the [Historic gallery](Historic-Copperplate-engravings).
+In the code, hatching is `begin_hatch` / `begin_lamina` in a material (parameters in the [README](https://github.com/perplexistential/Verdigray/blob/main/README.md#copperplate-parameters)). The 2007 course project built it; the final paper is [in the repo](https://github.com/perplexistential/Verdigray/blob/main/docs/final-paper-ray_traced_copperplate_engravings.pdf). The old results are in the [Historic gallery](Historic-Copperplate-engravings).
 
 The "paper" is just the colour of the gaps between the lines. In 2026 it (and the ink) became a parameter: see [Copper looks](Copper-looks).
 
 ## The check: does our engraving match Leister?
 
-On 2026-12-01 the code was checked line by line against the paper's equations (the full note: [`docs/notes/leister-check.md`](https://github.com/ThatsAMorais/Verdigray/blob/main/docs/notes/leister-check.md)). Two limits: the repo's copy of the paper omits its appendix of parameter values, and its Figure 2 images are substitutes, so the recommended values come from the formulas and Figure 2.
+On 2026-12-01 the code was checked line by line against the paper's equations (the full note: [`docs/notes/leister-check.md`](https://github.com/perplexistential/Verdigray/blob/main/docs/notes/leister-check.md)). Two limits: the repo's copy of the paper omits its appendix of parameter values, and its Figure 2 images are substitutes, so the recommended values come from the formulas and Figure 2.
 
 **Verdict: mostly right.** The structure is Leister's: a ray-traced hit point, planar laminae giving a sawtooth, a weighted sum plus the brightness term, then a black/white threshold. There were four deviations from the formulas:
 
@@ -39,7 +39,7 @@ Before and after, top to bottom: `ass4_refract_leister` and `desert_1_leister` a
 
 ## Cross-hatch sphere
 
-Leister's Fig. 2(4): two laminae joined by the union of Eq.4, the second with `c = -1`, so paper shows only where both sawtooths are light. Scene: [`leister_crosshatch.ray`](https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/leister_crosshatch.ray). The key light is at upper left: heavy crossing in shadow, open paper at the highlight.
+Leister's Fig. 2(4): two laminae joined by the union of Eq.4, the second with `c = -1`, so paper shows only where both sawtooths are light. Scene: [`leister_crosshatch.ray`](https://github.com/perplexistential/Verdigray/blob/main/scenes/leister_crosshatch.ray). The key light is at upper left: heavy crossing in shadow, open paper at the highlight.
 
 [![cross-hatch sphere](images/leister/crosshatch-after.png)](images/leister/crosshatch-after.png)
 
