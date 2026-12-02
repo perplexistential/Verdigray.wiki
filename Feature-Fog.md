@@ -1,6 +1,6 @@
 # Fog
 
-`2026` · feature 26 of 28 · [← Path tracing and filmic tone](Feature-Path-tracing-and-filmic-tone) · [All features](Features) · [Penumbra showcase →](Feature-Penumbra-showcase)
+`2026` · feature 26 of 29 · [← Path tracing and filmic tone](Feature-Path-tracing-and-filmic-tone) · [All features](Features) · [Penumbra showcase →](Feature-Penumbra-showcase)
 
 Air is not empty. A little haze fades the far end of a room, tints it, and makes lights glow. Here is the same still life, the [penumbra showcase](Feature-Penumbra-showcase), without fog and with a light warm haze.
 

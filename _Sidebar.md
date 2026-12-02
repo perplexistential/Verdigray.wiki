@@ -30,6 +30,7 @@
     - [Path tracing and filmic tone](Feature-Path-tracing-and-filmic-tone)
     - [Fog](Feature-Fog)
     - [Penumbra showcase](Feature-Penumbra-showcase)
+    - [Caustics](Feature-Caustics)
     - [The marble bust](Feature-The-marble-bust)
 - [New renders (2026)](New-renders-2026)
 - [Copper looks](Copper-looks)
