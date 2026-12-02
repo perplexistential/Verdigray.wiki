@@ -1,6 +1,6 @@
 # Penumbra showcase
 
-`2026` · feature 26 of 28 · [← Path tracing and filmic tone](Feature-Path-tracing-and-filmic-tone) · [All features](Features) · [The Backrooms →](Feature-The-Backrooms)
+`2026` · feature 27 of 29 · [← Fog](Feature-Fog) · [All features](Features) · [The Backrooms →](Feature-The-Backrooms)
 
 Look at the long shadows on the cloth. Where an object touches the table, its shadow is sharp. Further out, the same shadow gets softer, until the far end is a faint blur. That is what a real window does, and it is what a sized light gives you.
 
@@ -33,4 +33,4 @@ end_light
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/penumbra_wine.ray"><code>penumbra_wine.ray</code></a>; the bottle, glass, wine and cork are lathe models in <a href="https://github.com/perplexistential/Verdigray/tree/main/models/wine"><code>models/wine</code></a>.
 
 ---
-[← Path tracing and filmic tone](Feature-Path-tracing-and-filmic-tone) · [All features](Features) · [The Backrooms →](Feature-The-Backrooms)
+[← Fog](Feature-Fog) · [All features](Features) · [The Backrooms →](Feature-The-Backrooms)
