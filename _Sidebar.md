@@ -1,0 +1,15 @@
+**[Verdigray](Home)**
+
+- [New renders (2026)](New-renders-2026)
+- [Copper looks](Copper-looks)
+- [Copperplate engraving (Leister)](Copperplate-engraving-Leister)
+- [Speed](Speed)
+- [Historic gallery (2007)](Historic-gallery-2007)
+  - [Early versions](Historic-Early-versions)
+  - [Reflection and refraction](Historic-Reflection-and-refraction)
+  - [Supersampling and motion blur](Historic-Supersampling-and-motion-blur)
+  - [Textures and tone shading](Historic-Textures-and-tone-shading)
+  - [Silhouette edges](Historic-Silhouette-edges)
+  - [Copperplate engravings](Historic-Copperplate-engravings)
+  - [The desert scene](Historic-Desert-scene)
+  - [Leftover render outputs](Historic-Leftover-render-outputs)
