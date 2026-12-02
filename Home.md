@@ -10,13 +10,13 @@
 
 *One scanned statue (Aphrodite), three ways: all from the same ray tracer. See [The marble bust](Feature-The-marble-bust).*
 
-Verdigray began in 2007 as a grad-school ray tracer (an Advanced Computer Graphics course project) and is now a fast, multi-threaded one. **The goal of the raytracer is making art**: its signature is the *copperplate engraving* look, where hatching lines follow Leister's 1994 paper "Computer Generated Copper Plates". The code is at [github.com/ThatsAMorais/Verdigray](https://github.com/ThatsAMorais/Verdigray).
+Verdigray began in 2007 as a grad-school ray tracer (an Advanced Computer Graphics course project) and is now a fast, multi-threaded one. **The goal of the raytracer is making art**: its signature is the *copperplate engraving* look, where hatching lines follow Leister's 1994 paper "Computer Generated Copper Plates". The code is at [github.com/perplexistential/Verdigray](https://github.com/perplexistential/Verdigray).
 
 **New here? Start with [Features](Features):** the story of the ray tracer, one feature at a time, from the 2007 college version (rays, lighting, shadows, glass) to everything added in 2026. The rest of the wiki is a browsable gallery of what it makes. Pick a page below, or use the sidebar.
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="Features"><img src="images/thumbs/features.png" alt="Features"></a><br><b><a href="Features">Features</a></b><br>The story, feature by feature: 25 short pages, 2007 college to 2026.</td>
+<td align="center" width="33%"><a href="Features"><img src="images/thumbs/features.png" alt="Features"></a><br><b><a href="Features">Features</a></b><br>The story, feature by feature: 27 short pages, 2007 college to 2026.</td>
 <td align="center" width="33%"><a href="New-renders-2026"><img src="images/thumbs/new.png" alt="New renders (2026)"></a><br><b><a href="New-renders-2026">New renders (2026)</a></b><br>Six scenes from <code>make gallery-render</code>, with render times.</td>
 <td align="center" width="33%"><a href="Copper-looks"><img src="images/thumbs/copper.png" alt="Copper looks"></a><br><b><a href="Copper-looks">Copper looks</a></b><br>Six ink-and-paper colour schemes, and how to set them.</td>
 </tr>

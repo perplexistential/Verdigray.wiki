@@ -27,6 +27,8 @@
     - [Depth of field](Feature-Depth-of-field)
     - [Subsurface scattering](Feature-Subsurface-scattering)
     - [Stippling](Feature-Stippling)
+    - [Path tracing and filmic tone](Feature-Path-tracing-and-filmic-tone)
+    - [The Backrooms](Feature-The-Backrooms)
     - [The marble bust](Feature-The-marble-bust)
 - [New renders (2026)](New-renders-2026)
 - [Copper looks](Copper-looks)

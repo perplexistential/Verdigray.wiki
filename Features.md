@@ -2,7 +2,7 @@
 
 Back to [Home](Home).
 
-This is the story of the ray tracer, one feature at a time, in the order they were built. It starts with the **2007 college ray tracer** (an Advanced Computer Graphics course project): rays, spheres, lighting and shading, then reflection, glass, blur, textures and finally the copperplate engraving. Then come the **2026 additions**: speed, colour, movies, 3D models, soft shadows, lens blur, marble, stippling. Each page is short and picture-first. Start at [Rays and the camera](Feature-Rays-and-camera) and use *Next* to walk through all 25.
+This is the story of the ray tracer, one feature at a time, in the order they were built. It starts with the **2007 college ray tracer** (an Advanced Computer Graphics course project): rays, spheres, lighting and shading, then reflection, glass, blur, textures and finally the copperplate engraving. Then come the **2026 additions**: speed, colour, movies, 3D models, soft shadows, lens blur, marble, stippling, path tracing with a filmic tone curve, and the Backrooms. Each page is short and picture-first. Start at [Rays and the camera](Feature-Rays-and-camera) and use *Next* to walk through all 27.
 
 ## 2007 (college)
 
@@ -36,7 +36,9 @@ This is the story of the ray tracer, one feature at a time, in the order they we
 <tr><td align="center" width="25%"><a href="Feature-Depth-of-field"><img src="images/2026/depth-of-field.png" width="200" alt="Depth of field"></a></td><td valign="top"><b>22. <a href="Feature-Depth-of-field">Depth of field</a></b><br>A camera lens that keeps one distance sharp and blurs the rest.</td></tr>
 <tr><td align="center" width="25%"><a href="Feature-Subsurface-scattering"><img src="images/2026/subsurface.png" width="200" alt="Subsurface scattering"></a></td><td valign="top"><b>23. <a href="Feature-Subsurface-scattering">Subsurface scattering</a></b><br>Light soaks into marble, wax or skin and glows out nearby.</td></tr>
 <tr><td align="center" width="25%"><a href="Feature-Stippling"><img src="images/2026/stippling.png" width="200" alt="Stippling"></a></td><td valign="top"><b>24. <a href="Feature-Stippling">Stippling</a></b><br>Tone drawn as dots instead of lines: more and bigger dots in the dark.</td></tr>
-<tr><td align="center" width="25%"><a href="Feature-The-marble-bust"><img src="images/2026/marble_bust_hero.png" width="200" alt="The marble bust (finale)"></a></td><td valign="top"><b>25. <a href="Feature-The-marble-bust">The marble bust (finale)</a></b><br>Everything together: one scanned statue, rendered as marble, as an engraving and as a stipple.</td></tr>
+<tr><td align="center" width="25%"><a href="Feature-Path-tracing-and-filmic-tone"><img src="images/2026/path-tracing.png" width="200" alt="Path tracing and filmic tone"></a></td><td valign="top"><b>25. <a href="Feature-Path-tracing-and-filmic-tone">Path tracing and filmic tone</a></b><br>Light that bounces from wall to wall, and a tone curve that keeps the highlights from burning out.</td></tr>
+<tr><td align="center" width="25%"><a href="Feature-The-Backrooms"><img src="images/2026/backrooms.png" width="200" alt="The Backrooms"></a></td><td valign="top"><b>26. <a href="Feature-The-Backrooms">The Backrooms</a></b><br>A yellow hallway lit only by its ceiling panels: the path tracer's showpiece.</td></tr>
+<tr><td align="center" width="25%"><a href="Feature-The-marble-bust"><img src="images/2026/marble_bust_hero.png" width="200" alt="The marble bust (finale)"></a></td><td valign="top"><b>27. <a href="Feature-The-marble-bust">The marble bust (finale)</a></b><br>Everything together: one scanned statue, rendered as marble, as an engraving and as a stipple.</td></tr>
 </table>
 
 Other pages: [Historic gallery (2007)](Historic-gallery-2007) · [New renders (2026)](New-renders-2026) · [Copper looks](Copper-looks) · [Speed](Speed).
