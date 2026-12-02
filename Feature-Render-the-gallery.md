@@ -1,6 +1,6 @@
 # Render the gallery in one command
 
-`2026` · feature 18 of 27 · [← Copper colours](Feature-Copper-colours) · [All features](Features) · [Movies →](Feature-Movies)
+`2026` · feature 18 of 28 · [← Copper colours](Feature-Copper-colours) · [All features](Features) · [Movies →](Feature-Movies)
 
 `make gallery-render` renders every scene on a list, prints the time of each, and builds a thumbnail contact sheet, so you can see in a minute whether a change broke anything.
 

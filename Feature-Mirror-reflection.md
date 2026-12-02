@@ -1,6 +1,6 @@
 # Mirror reflection
 
-`2007 (college)` · feature 5 of 27 · [← Hard shadows](Feature-Hard-shadows) · [All features](Features) · [Glossy (blurred) reflection →](Feature-Glossy-reflection)
+`2007 (college)` · feature 5 of 28 · [← Hard shadows](Feature-Hard-shadows) · [All features](Features) · [Glossy (blurred) reflection →](Feature-Glossy-reflection)
 
 Give a material a `reflectivity` and it becomes a mirror, showing the rest of the scene bent around its curved surface. Look at the small blue spheres: each holds a little picture of the big ones.
 

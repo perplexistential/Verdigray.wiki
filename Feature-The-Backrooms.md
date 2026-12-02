@@ -1,6 +1,6 @@
 # The Backrooms
 
-`2026` · feature 26 of 27 · [← Path tracing and filmic tone](Feature-Path-tracing-and-filmic-tone) · [All features](Features) · [The marble bust (finale) →](Feature-The-marble-bust)
+`2026` · feature 27 of 28 · [← Penumbra showcase](Feature-Penumbra-showcase) · [All features](Features) · [The marble bust (finale) →](Feature-The-marble-bust)
 
 A hallway lit only by its ceiling panels: yellow wallpaper, damp carpet, doorless openings, and a turn at the end. It is the path tracer's showpiece, since the whole look is light bouncing off yellow walls.
 
@@ -34,4 +34,4 @@ end_material
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/backrooms.ray"><code>backrooms.ray</code></a>. More on how the light is computed in [Path tracing and filmic tone](Feature-Path-tracing-and-filmic-tone).
 
 ---
-[← Path tracing and filmic tone](Feature-Path-tracing-and-filmic-tone) · [All features](Features) · [The marble bust (finale) →](Feature-The-marble-bust)
+[← Penumbra showcase](Feature-Penumbra-showcase) · [All features](Features) · [The marble bust (finale) →](Feature-The-marble-bust)

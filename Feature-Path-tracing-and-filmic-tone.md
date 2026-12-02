@@ -1,6 +1,6 @@
 # Path tracing and filmic tone
 
-`2026` · feature 25 of 27 · [← Stippling](Feature-Stippling) · [All features](Features) · [The Backrooms →](Feature-The-Backrooms)
+`2026` · feature 25 of 28 · [← Stippling](Feature-Stippling) · [All features](Features) · [Penumbra showcase →](Feature-Penumbra-showcase)
 
 The original ray tracer fakes the light that bounces around a room. The path tracer follows it: colour bleeds from wall to wall, and the corners fill in. A filmic tone curve then keeps the bright parts from burning out.
 
@@ -34,4 +34,4 @@ end_material
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/cornell_box.ray"><code>cornell_box.ray</code></a>, <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/still_life.ray"><code>still_life.ray</code></a>; code in <a href="https://github.com/perplexistential/Verdigray/blob/main/src/path.cc"><code>src/path.cc</code></a> and <a href="https://github.com/perplexistential/Verdigray/blob/main/src/tonemap.h"><code>src/tonemap.h</code></a>.
 
 ---
-[← Stippling](Feature-Stippling) · [All features](Features) · [The Backrooms →](Feature-The-Backrooms)
+[← Stippling](Feature-Stippling) · [All features](Features) · [Penumbra showcase →](Feature-Penumbra-showcase)

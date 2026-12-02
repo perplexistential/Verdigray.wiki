@@ -1,6 +1,6 @@
 # Frosted (blurred) refraction
 
-`2007 (college)` · feature 11 of 27 · [← Image textures](Feature-Image-textures) · [All features](Features) · [Tone shading →](Feature-Tone-shading)
+`2007 (college)` · feature 11 of 28 · [← Image textures](Feature-Image-textures) · [All features](Features) · [Tone shading →](Feature-Tone-shading)
 
 Clear glass keeps the view behind it sharp. Frosted glass scatters it. This is the glossy trick of [Glossy reflection](Feature-Glossy-reflection) applied to the rays that go *through* the surface.
 

@@ -1,6 +1,6 @@
 # Soft shadows (area lights)
 
-`2026` · feature 21 of 27 · [← OBJ meshes](Feature-OBJ-meshes) · [All features](Features) · [Depth of field →](Feature-Depth-of-field)
+`2026` · feature 21 of 28 · [← OBJ meshes](Feature-OBJ-meshes) · [All features](Features) · [Depth of field →](Feature-Depth-of-field)
 
 [Hard shadows](Feature-Hard-shadows) come from a light with no size. Real lights have size, so real shadows fade at the edges (the *penumbra*). With a sized light the shadows soften, and in an engraving the line weight fades with them.
 
@@ -12,7 +12,7 @@
 
 ## How it works
 
-Instead of one shadow ray, the tracer shoots several from each point toward jittered spots on the light (a sphere, or a rectangle). The fraction that get through dims the light by that much. `shadow_samples` sets how many rays per light (16 by default); more is smoother and slower. Without a size, a light is the old point light and renders exactly as before.
+Instead of one shadow ray, the tracer shoots several from each point toward jittered spots on the light (a sphere, or a rectangle). The fraction that get through dims the light by that much. `shadow_samples` sets how many rays per light (16 by default); more is smoother and slower. Without a size, a light is the old point light and renders exactly as before. For a showcase, see the [Penumbra showcase](Feature-Penumbra-showcase).
 
 ## In the scene file
 

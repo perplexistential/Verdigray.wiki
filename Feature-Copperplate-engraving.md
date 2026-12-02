@@ -1,6 +1,6 @@
 # Copperplate engraving
 
-`2007 (college)` · feature 14 of 27 · [← Silhouette edges](Feature-Silhouette-edges) · [All features](Features) · [Speed: threads, adaptive sampling, BVH →](Feature-Speed)
+`2007 (college)` · feature 14 of 28 · [← Silhouette edges](Feature-Silhouette-edges) · [All features](Features) · [Speed: threads, adaptive sampling, BVH →](Feature-Speed)
 
 The end point of the course project, and the look the whole project is named for. Light and dark are not shades of grey but *line thickness*: thick ink lines in shadow, thin in the light, like an old engraved print. The lines wrap around the objects in 3D.
 
