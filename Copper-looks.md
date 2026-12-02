@@ -1,10 +1,6 @@
 # Copper looks
 
-The engraving's colours are not fixed to black on white: ink and paper are scene parameters. Six looks, each applied to three scenes (a glass-sphere scene, Leister's cross-hatch sphere, and the engraved city). Back to [Home](Home).
-
-[![all looks](images/copper/copper-looks-sheet.png)](images/copper/copper-looks-sheet.png)
-
-*The contact sheet: rows are `ass4_refract_leister`, `leister_crosshatch` and `engraved_city`; columns are the six looks below.*
+The engraving's colours are not fixed to black on white: ink and paper are scene parameters. Six looks, each applied to three scenes (a glass-sphere scene, Leister's cross-hatch sphere, and the engraved city). Every image below is its own render, shown at 400 px wide: click one to open the full-size file (800 px, or 1000 px for the city). Back to [Home](Home).
 
 ## Setting a look in a scene file
 
@@ -38,63 +34,59 @@ end_material
 | 5. Bright copper ink on oxidised plate | `.88 .54 .30` | `.10 .06 .045` | `0.35` |
 | 6. Rose gilt: oxblood ink on rose copper | `.30 .10 .07` | `.86 .60 .48` | `0.30` |
 
-## 1. Sepia print on cream laid paper
+## Glass spheres over an engraved floor
 
-`ink_color .17 .10 .05` · `paper_color .95 .90 .78` · `paper_mix 0`
+Scene `ass4_refract_leister`, 800x800, rendered 2026-12-01 in each look.
 
-<table><tr>
-<td><a href="images/copper/ass4_refract_leister_sepia.png"><img src="images/copper/ass4_refract_leister_sepia.png" alt="sepia, glass spheres"></a></td>
-<td><a href="images/copper/leister_crosshatch_sepia.png"><img src="images/copper/leister_crosshatch_sepia.png" alt="sepia, cross-hatch sphere"></a></td>
-<td><a href="images/copper/engraved_city_sepia.png"><img src="images/copper/engraved_city_sepia.png" alt="sepia, engraved city"></a></td>
-</tr></table>
+<table>
+<tr>
+<td valign="top" width="50%" align="center"><a href="images/copper/ass4_refract_leister_sepia.png"><img src="images/copper/ass4_refract_leister_sepia.png" width="400" alt="1. Sepia print on cream laid paper, Glass spheres over an engraved floor"></a><br><sub><b>1. Sepia print on cream laid paper</b></sub><br><sub><code>ink .17 .10 .05</code> · <code>paper .95 .90 .78</code> · <code>mix 0</code></sub></td>
+<td valign="top" width="50%" align="center"><a href="images/copper/ass4_refract_leister_copperink.png"><img src="images/copper/ass4_refract_leister_copperink.png" width="400" alt="2. Copper-red ink on warm paper, Glass spheres over an engraved floor"></a><br><sub><b>2. Copper-red ink on warm paper</b></sub><br><sub><code>ink .52 .20 .09</code> · <code>paper .96 .90 .80</code> · <code>mix 0</code></sub></td>
+</tr>
+<tr>
+<td valign="top" width="50%" align="center"><a href="images/copper/ass4_refract_leister_plate.png"><img src="images/copper/ass4_refract_leister_plate.png" width="400" alt="3. Copper plate: dark ink on copper, Glass spheres over an engraved floor"></a><br><sub><b>3. Copper plate: dark ink on copper</b></sub><br><sub><code>ink .13 .06 .03</code> · <code>paper .72 .45 .20</code> · <code>mix 0.45</code></sub></td>
+<td valign="top" width="50%" align="center"><a href="images/copper/ass4_refract_leister_verdigris.png"><img src="images/copper/ass4_refract_leister_verdigris.png" width="400" alt="4. Verdigris: copper ink on patina, Glass spheres over an engraved floor"></a><br><sub><b>4. Verdigris: copper ink on patina</b></sub><br><sub><code>ink .50 .24 .10</code> · <code>paper .52 .76 .68</code> · <code>mix 0.30</code></sub></td>
+</tr>
+<tr>
+<td valign="top" width="50%" align="center"><a href="images/copper/ass4_refract_leister_negative.png"><img src="images/copper/ass4_refract_leister_negative.png" width="400" alt="5. Bright copper ink on oxidised plate, Glass spheres over an engraved floor"></a><br><sub><b>5. Bright copper ink on oxidised plate</b></sub><br><sub><code>ink .88 .54 .30</code> · <code>paper .10 .06 .045</code> · <code>mix 0.35</code></sub></td>
+<td valign="top" width="50%" align="center"><a href="images/copper/ass4_refract_leister_rosegilt.png"><img src="images/copper/ass4_refract_leister_rosegilt.png" width="400" alt="6. Rose gilt: oxblood ink on rose copper, Glass spheres over an engraved floor"></a><br><sub><b>6. Rose gilt: oxblood ink on rose copper</b></sub><br><sub><code>ink .30 .10 .07</code> · <code>paper .86 .60 .48</code> · <code>mix 0.30</code></sub></td>
+</tr>
+</table>
 
-## 2. Copper-red ink on warm paper
+## Leister's cross-hatch sphere
 
-`ink_color .52 .20 .09` · `paper_color .96 .90 .80` · `paper_mix 0`
+Scene `leister_crosshatch`, 800x800, rendered 2026-12-01 in each look.
 
-<table><tr>
-<td><a href="images/copper/ass4_refract_leister_copperink.png"><img src="images/copper/ass4_refract_leister_copperink.png" alt="copperink, glass spheres"></a></td>
-<td><a href="images/copper/leister_crosshatch_copperink.png"><img src="images/copper/leister_crosshatch_copperink.png" alt="copperink, cross-hatch sphere"></a></td>
-<td><a href="images/copper/engraved_city_copperink.png"><img src="images/copper/engraved_city_copperink.png" alt="copperink, engraved city"></a></td>
-</tr></table>
+<table>
+<tr>
+<td valign="top" width="50%" align="center"><a href="images/copper/leister_crosshatch_sepia.png"><img src="images/copper/leister_crosshatch_sepia.png" width="400" alt="1. Sepia print on cream laid paper, Leister's cross-hatch sphere"></a><br><sub><b>1. Sepia print on cream laid paper</b></sub><br><sub><code>ink .17 .10 .05</code> · <code>paper .95 .90 .78</code> · <code>mix 0</code></sub></td>
+<td valign="top" width="50%" align="center"><a href="images/copper/leister_crosshatch_copperink.png"><img src="images/copper/leister_crosshatch_copperink.png" width="400" alt="2. Copper-red ink on warm paper, Leister's cross-hatch sphere"></a><br><sub><b>2. Copper-red ink on warm paper</b></sub><br><sub><code>ink .52 .20 .09</code> · <code>paper .96 .90 .80</code> · <code>mix 0</code></sub></td>
+</tr>
+<tr>
+<td valign="top" width="50%" align="center"><a href="images/copper/leister_crosshatch_plate.png"><img src="images/copper/leister_crosshatch_plate.png" width="400" alt="3. Copper plate: dark ink on copper, Leister's cross-hatch sphere"></a><br><sub><b>3. Copper plate: dark ink on copper</b></sub><br><sub><code>ink .13 .06 .03</code> · <code>paper .72 .45 .20</code> · <code>mix 0.45</code></sub></td>
+<td valign="top" width="50%" align="center"><a href="images/copper/leister_crosshatch_verdigris.png"><img src="images/copper/leister_crosshatch_verdigris.png" width="400" alt="4. Verdigris: copper ink on patina, Leister's cross-hatch sphere"></a><br><sub><b>4. Verdigris: copper ink on patina</b></sub><br><sub><code>ink .50 .24 .10</code> · <code>paper .52 .76 .68</code> · <code>mix 0.30</code></sub></td>
+</tr>
+<tr>
+<td valign="top" width="50%" align="center"><a href="images/copper/leister_crosshatch_negative.png"><img src="images/copper/leister_crosshatch_negative.png" width="400" alt="5. Bright copper ink on oxidised plate, Leister's cross-hatch sphere"></a><br><sub><b>5. Bright copper ink on oxidised plate</b></sub><br><sub><code>ink .88 .54 .30</code> · <code>paper .10 .06 .045</code> · <code>mix 0.35</code></sub></td>
+<td valign="top" width="50%" align="center"><a href="images/copper/leister_crosshatch_rosegilt.png"><img src="images/copper/leister_crosshatch_rosegilt.png" width="400" alt="6. Rose gilt: oxblood ink on rose copper, Leister's cross-hatch sphere"></a><br><sub><b>6. Rose gilt: oxblood ink on rose copper</b></sub><br><sub><code>ink .30 .10 .07</code> · <code>paper .86 .60 .48</code> · <code>mix 0.30</code></sub></td>
+</tr>
+</table>
 
-## 3. Copper plate: dark ink on copper
+## The engraved city
 
-`ink_color .13 .06 .03` · `paper_color .72 .45 .20` · `paper_mix 0.45`
+Scene `engraved_city`, 1000x625, rendered 2026-12-01 in each look.
 
-<table><tr>
-<td><a href="images/copper/ass4_refract_leister_plate.png"><img src="images/copper/ass4_refract_leister_plate.png" alt="plate, glass spheres"></a></td>
-<td><a href="images/copper/leister_crosshatch_plate.png"><img src="images/copper/leister_crosshatch_plate.png" alt="plate, cross-hatch sphere"></a></td>
-<td><a href="images/copper/engraved_city_plate.png"><img src="images/copper/engraved_city_plate.png" alt="plate, engraved city"></a></td>
-</tr></table>
-
-## 4. Verdigris: copper ink on patina
-
-`ink_color .50 .24 .10` · `paper_color .52 .76 .68` · `paper_mix 0.30`
-
-<table><tr>
-<td><a href="images/copper/ass4_refract_leister_verdigris.png"><img src="images/copper/ass4_refract_leister_verdigris.png" alt="verdigris, glass spheres"></a></td>
-<td><a href="images/copper/leister_crosshatch_verdigris.png"><img src="images/copper/leister_crosshatch_verdigris.png" alt="verdigris, cross-hatch sphere"></a></td>
-<td><a href="images/copper/engraved_city_verdigris.png"><img src="images/copper/engraved_city_verdigris.png" alt="verdigris, engraved city"></a></td>
-</tr></table>
-
-## 5. Bright copper ink on oxidised plate
-
-`ink_color .88 .54 .30` · `paper_color .10 .06 .045` · `paper_mix 0.35`
-
-<table><tr>
-<td><a href="images/copper/ass4_refract_leister_negative.png"><img src="images/copper/ass4_refract_leister_negative.png" alt="negative, glass spheres"></a></td>
-<td><a href="images/copper/leister_crosshatch_negative.png"><img src="images/copper/leister_crosshatch_negative.png" alt="negative, cross-hatch sphere"></a></td>
-<td><a href="images/copper/engraved_city_negative.png"><img src="images/copper/engraved_city_negative.png" alt="negative, engraved city"></a></td>
-</tr></table>
-
-## 6. Rose gilt: oxblood ink on rose copper
-
-`ink_color .30 .10 .07` · `paper_color .86 .60 .48` · `paper_mix 0.30`
-
-<table><tr>
-<td><a href="images/copper/ass4_refract_leister_rosegilt.png"><img src="images/copper/ass4_refract_leister_rosegilt.png" alt="rosegilt, glass spheres"></a></td>
-<td><a href="images/copper/leister_crosshatch_rosegilt.png"><img src="images/copper/leister_crosshatch_rosegilt.png" alt="rosegilt, cross-hatch sphere"></a></td>
-<td><a href="images/copper/engraved_city_rosegilt.png"><img src="images/copper/engraved_city_rosegilt.png" alt="rosegilt, engraved city"></a></td>
-</tr></table>
-
+<table>
+<tr>
+<td valign="top" width="50%" align="center"><a href="images/copper/engraved_city_sepia.png"><img src="images/copper/engraved_city_sepia.png" width="400" alt="1. Sepia print on cream laid paper, The engraved city"></a><br><sub><b>1. Sepia print on cream laid paper</b></sub><br><sub><code>ink .17 .10 .05</code> · <code>paper .95 .90 .78</code> · <code>mix 0</code></sub></td>
+<td valign="top" width="50%" align="center"><a href="images/copper/engraved_city_copperink.png"><img src="images/copper/engraved_city_copperink.png" width="400" alt="2. Copper-red ink on warm paper, The engraved city"></a><br><sub><b>2. Copper-red ink on warm paper</b></sub><br><sub><code>ink .52 .20 .09</code> · <code>paper .96 .90 .80</code> · <code>mix 0</code></sub></td>
+</tr>
+<tr>
+<td valign="top" width="50%" align="center"><a href="images/copper/engraved_city_plate.png"><img src="images/copper/engraved_city_plate.png" width="400" alt="3. Copper plate: dark ink on copper, The engraved city"></a><br><sub><b>3. Copper plate: dark ink on copper</b></sub><br><sub><code>ink .13 .06 .03</code> · <code>paper .72 .45 .20</code> · <code>mix 0.45</code></sub></td>
+<td valign="top" width="50%" align="center"><a href="images/copper/engraved_city_verdigris.png"><img src="images/copper/engraved_city_verdigris.png" width="400" alt="4. Verdigris: copper ink on patina, The engraved city"></a><br><sub><b>4. Verdigris: copper ink on patina</b></sub><br><sub><code>ink .50 .24 .10</code> · <code>paper .52 .76 .68</code> · <code>mix 0.30</code></sub></td>
+</tr>
+<tr>
+<td valign="top" width="50%" align="center"><a href="images/copper/engraved_city_negative.png"><img src="images/copper/engraved_city_negative.png" width="400" alt="5. Bright copper ink on oxidised plate, The engraved city"></a><br><sub><b>5. Bright copper ink on oxidised plate</b></sub><br><sub><code>ink .88 .54 .30</code> · <code>paper .10 .06 .045</code> · <code>mix 0.35</code></sub></td>
+<td valign="top" width="50%" align="center"><a href="images/copper/engraved_city_rosegilt.png"><img src="images/copper/engraved_city_rosegilt.png" width="400" alt="6. Rose gilt: oxblood ink on rose copper, The engraved city"></a><br><sub><b>6. Rose gilt: oxblood ink on rose copper</b></sub><br><sub><code>ink .30 .10 .07</code> · <code>paper .86 .60 .48</code> · <code>mix 0.30</code></sub></td>
+</tr>
+</table>

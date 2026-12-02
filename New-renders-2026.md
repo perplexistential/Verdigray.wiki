@@ -4,32 +4,25 @@ The set produced by `make gallery-render` (list: [`gallery-scenes.txt`](https://
 
 Back to [Home](Home).
 
-## engraved_city, 1280x800, 4.6 s
-[![engraved_city](images/new/engraved_city.png)](images/new/engraved_city.png)
+Click any image for the full-size file.
 
-About 270 engraved towers (8.6k triangles), glass and chrome spheres, a mirror floor and a sunset. Scene: [`engraved_city.ray`](https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/engraved_city.ray). See it in six colour schemes on [Copper looks](Copper-looks).
+<table>
+<tr>
+<td valign="top" width="100%" align="center"><a href="images/new/engraved_city.png"><img src="images/new/engraved_city.png" width="800" alt="engraved_city"></a><br><sub><b>engraved_city, 1280x800, 4.6 s</b></sub><br>About 270 engraved towers (8.6k triangles), glass and chrome spheres, a mirror floor and a sunset. Scene: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/engraved_city.ray"><code>engraved_city.ray</code></a>. See it in six colour schemes on <a href="Copper-looks">Copper looks</a>.</td>
+</tr>
+</table>
 
-## desert_1_1000px, 1000x1000, 2.1 s
-[![desert_1_1000px](images/new/desert_1_1000px.png)](images/new/desert_1_1000px.png)
-
-The author's desert at 1000 px: an engraved pyramid and sphere, refraction, a textured floor and a motion-blurred sun. Scene: [`desert_1_1000px.ray`](https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/desert_1_1000px.ray). Its hatching changed with the Leister fix: see [Copperplate engraving (Leister)](Copperplate-engraving-Leister).
-
-## ass4_refract, 500x500, 0.4 s
-[![ass4_refract](images/new/ass4_refract.png)](images/new/ass4_refract.png)
-
-Copperplate engraving of refracting glass spheres over an engraved block. Scene: [`ass4_refract.ray`](https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/ass4_refract.ray).
-
-## heavy_field, 300x300, 0.3 s
-[![heavy_field](images/new/heavy_field.png)](images/new/heavy_field.png)
-
-A 3200-triangle terrain and 100 cubes, a textured sphere and motion blur. It took 92.7 s before the BVH and Embree work: see [Speed](Speed). Scene: [`heavy_field.ray`](https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/heavy_field.ray).
-
-## pyramid, 500x500, 1.9 s
-[![pyramid](images/new/pyramid.png)](images/new/pyramid.png)
-
-Blurred reflections and textures, with 25% of the pixels fully sampled. Scene: [`pyramid.ray`](https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/pyramid.ray).
-
-## triforce, 600x600, 0.4 s
-[![triforce](images/new/triforce.png)](images/new/triforce.png)
-
-Polygons and translucency. Scene: [`triforce.ray`](https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/triforce.ray).
+<table>
+<tr>
+<td valign="top" width="50%" align="center"><a href="images/new/desert_1_1000px.png"><img src="images/new/desert_1_1000px.png" width="400" alt="desert_1_1000px"></a><br><sub><b>desert_1_1000px, 1000x1000, 2.1 s</b></sub><br>The author's desert at 1000 px: an engraved pyramid and sphere, refraction, a textured floor and a motion-blurred sun. Scene: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/desert_1_1000px.ray"><code>desert_1_1000px.ray</code></a>. Its hatching changed with the Leister fix: see <a href="Copperplate-engraving-Leister">Copperplate engraving (Leister)</a>.</td>
+<td valign="top" width="50%" align="center"><a href="images/new/ass4_refract.png"><img src="images/new/ass4_refract.png" width="400" alt="ass4_refract"></a><br><sub><b>ass4_refract, 500x500, 0.4 s</b></sub><br>Copperplate engraving of refracting glass spheres over an engraved block. Scene: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/ass4_refract.ray"><code>ass4_refract.ray</code></a>.</td>
+</tr>
+<tr>
+<td valign="top" width="50%" align="center"><a href="images/new/heavy_field_900px.png"><img src="images/new/heavy_field_900px.png" width="400" alt="heavy_field"></a><br><sub><b>heavy_field, 900x900 here (scene default 300x300), 1.5 s</b></sub><br>A 3200-triangle terrain and 100 cubes, a textured sphere and motion blur. The scene file's own size is 300x300, which took 0.3 s; this copy was re-rendered at 900 px in 1.5 s so it is big enough to see. It took 92.7 s before the BVH and Embree work: see <a href="Speed">Speed</a>. Scene: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/heavy_field.ray"><code>heavy_field.ray</code></a>.</td>
+<td valign="top" width="50%" align="center"><a href="images/new/pyramid.png"><img src="images/new/pyramid.png" width="400" alt="pyramid"></a><br><sub><b>pyramid, 500x500, 1.9 s</b></sub><br>Blurred reflections and textures, with 25% of the pixels fully sampled. Scene: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/pyramid.ray"><code>pyramid.ray</code></a>.</td>
+</tr>
+<tr>
+<td valign="top" width="50%" align="center"><a href="images/new/triforce.png"><img src="images/new/triforce.png" width="400" alt="triforce"></a><br><sub><b>triforce, 600x600, 0.4 s</b></sub><br>Polygons and translucency. Scene: <a href="https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/triforce.ray"><code>triforce.ray</code></a>.</td>
+<td></td>
+</tr>
+</table>

@@ -41,12 +41,12 @@ Before and after, top to bottom: `ass4_refract_leister` and `desert_1_leister` a
 
 Leister's Fig. 2(4): two laminae joined by the union of Eq.4, the second with `c = -1`, so paper shows only where both sawtooths are light. Scene: [`leister_crosshatch.ray`](https://github.com/ThatsAMorais/Verdigray/blob/main/scenes/leister_crosshatch.ray). The key light is at upper left: heavy crossing in shadow, open paper at the highlight.
 
-![cross-hatch sphere](images/leister/crosshatch-after.png)
+[![cross-hatch sphere](images/leister/crosshatch-after.png)](images/leister/crosshatch-after.png)
 
 In colour, on the [copper looks](Copper-looks):
 
 <table><tr>
-<td><img src="images/copper/leister_crosshatch_sepia.png" alt="cross-hatch, sepia"></td>
-<td><img src="images/copper/leister_crosshatch_plate.png" alt="cross-hatch, copper plate"></td>
-<td><img src="images/copper/leister_crosshatch_verdigris.png" alt="cross-hatch, verdigris"></td>
+<td align="center"><a href="images/copper/leister_crosshatch_sepia.png"><img src="images/copper/leister_crosshatch_sepia.png" width="260" alt="cross-hatch, sepia"></a></td>
+<td align="center"><a href="images/copper/leister_crosshatch_plate.png"><img src="images/copper/leister_crosshatch_plate.png" width="260" alt="cross-hatch, copper plate"></a></td>
+<td align="center"><a href="images/copper/leister_crosshatch_verdigris.png"><img src="images/copper/leister_crosshatch_verdigris.png" width="260" alt="cross-hatch, verdigris"></a></td>
 </tr></table>
