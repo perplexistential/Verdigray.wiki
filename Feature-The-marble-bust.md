@@ -1,6 +1,6 @@
 # The marble bust (finale)
 
-`2026` · feature 31 of 31 · [← Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors) · [All features](Features) · [Features →](Features)
+`2026` · feature 32 of 32 · [← Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors) · [All features](Features) · [Features →](Features)
 
 The same Aphrodite bust, three ways. They use almost every feature in this story: [OBJ meshes](Feature-OBJ-meshes) for the statue, [subsurface scattering](Feature-Subsurface-scattering) for the marble, [soft shadows](Feature-Soft-shadows) from a big light, [Leister's engraving](Feature-Leister-check-and-fixes) and [colours](Feature-Copper-colours), [stippling](Feature-Stippling), and the [speed work](Feature-Speed) that makes 250,000 triangles quick.
 

@@ -1,6 +1,6 @@
 # Studio and sky lighting
 
-`2026` · feature 29 of 31 · [← Caustics](Feature-Caustics) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 29 of 32 · [← Caustics](Feature-Caustics) · [All features](Features) · [Clearcoat, sheen and soft plastics →](Feature-Clearcoat-sheen-and-soft-plastics)
 
 Until now my scenes were lit by a few lamps I placed by hand, against a plain coloured background. The animation studios light their characters differently: with a photograph of a whole surrounding, a photo studio with its softboxes, or an open sky with the sun. Every direction in that photo is a light. Metal and glass reflect it, so the gold spheres show the studio's windows, the chrome shows clouds, and the objects sit in the light as if they were really there.
 
@@ -35,4 +35,4 @@ Without an `environment` line, every old scene renders exactly as before.
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/make_hdr_env.py"><code>make_hdr_env.py</code></a> writes <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/metals_studio.ray"><code>metals_studio.ray</code></a> and <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/metals_sky.ray"><code>metals_sky.ray</code></a>; the code is <a href="https://github.com/perplexistential/Verdigray/blob/main/src/env.cc"><code>src/env.cc</code></a>.
 
 ---
-[← Caustics](Feature-Caustics) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+[← Caustics](Feature-Caustics) · [All features](Features) · [Clearcoat, sheen and soft plastics →](Feature-Clearcoat-sheen-and-soft-plastics)

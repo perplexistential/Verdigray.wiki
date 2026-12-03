@@ -1,6 +1,6 @@
 # Refraction (glass)
 
-`2007 (college)` · feature 9 of 31 · [← Motion blur](Feature-Motion-blur) · [All features](Features) · [Image textures →](Feature-Image-textures)
+`2007 (college)` · feature 9 of 32 · [← Motion blur](Feature-Motion-blur) · [All features](Features) · [Image textures →](Feature-Image-textures)
 
 A glass ball bends the light passing through it, so the scene behind appears flipped and squeezed, and the ball is also a faint mirror.
 
