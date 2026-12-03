@@ -1,6 +1,6 @@
 # Clearcoat, sheen and soft plastics
 
-`2026` · feature 30 of 32 · [← Studio and sky lighting](Feature-Studio-and-sky-lighting) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 30 of 33 · [← Studio and sky lighting](Feature-Studio-and-sky-lighting) · [All features](Features) · [Bloom and glare →](Feature-Bloom-and-glare)
 
 I'm after a Pixar and Disney look, and the materials in those films are mostly not metal or glass. They're toy plastic, car paint, varnished furniture and velvet cushions. Each one is a surface with a second thin layer on top: a shine over a colour, a coat of lacquer over paint or wood, a soft glow along the edges of cloth. So I gave the path tracer those layers.
 
@@ -42,4 +42,4 @@ Materials without these words render exactly as before.
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/make_layered.py"><code>make_layered.py</code></a> writes the five <code>layered_*.ray</code> scenes and <a href="https://github.com/perplexistential/Verdigray/blob/main/tools/layered_sheet.sh"><code>layered_sheet.sh</code></a> renders them; the code is <a href="https://github.com/perplexistential/Verdigray/blob/main/src/principled.h"><code>src/principled.h</code></a>.
 
 ---
-[← Studio and sky lighting](Feature-Studio-and-sky-lighting) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+[← Studio and sky lighting](Feature-Studio-and-sky-lighting) · [All features](Features) · [Bloom and glare →](Feature-Bloom-and-glare)
