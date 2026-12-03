@@ -31,6 +31,7 @@
     - [Fog](Feature-Fog)
     - [Penumbra showcase](Feature-Penumbra-showcase)
     - [Caustics](Feature-Caustics)
+    - [Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors)
     - [The marble bust](Feature-The-marble-bust)
 - [New renders (2026)](New-renders-2026)
 - [Copper looks](Copper-looks)

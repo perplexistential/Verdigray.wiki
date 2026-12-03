@@ -1,6 +1,6 @@
 # Subsurface scattering
 
-`2026` · feature 23 of 29 · [← Depth of field](Feature-Depth-of-field) · [All features](Features) · [Stippling →](Feature-Stippling)
+`2026` · feature 23 of 30 · [← Depth of field](Feature-Depth-of-field) · [All features](Features) · [Stippling →](Feature-Stippling)
 
 Marble is not opaque like paint: light goes in, scatters, and comes out some distance away, so thin parts glow and the shadow edges soften. That is the difference between plastic and stone.
 
