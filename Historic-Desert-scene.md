@@ -1,6 +1,6 @@
 # The desert scene
 
-The scene the author kept coming back to: a pyramid, a sunset, glass spheres and a reflective floor. These are the renders on the way, from first working version to the final.
+The scene I kept coming back to: a pyramid, a sunset, glass spheres and a reflective floor. These are the renders on the way, from first working version to the final.
 
 [Historic gallery index](Historic-gallery-2007)
 

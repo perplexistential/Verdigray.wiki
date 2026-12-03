@@ -1,6 +1,6 @@
 # Leftover render outputs
 
-`outfile.ppm` files that were left behind in the repo and in the old archives: whatever the last render was when the author saved. Unlabeled, kept so nothing is lost. (Three more `outfile.ppm` copies in the archives were truncated renders and could not be decoded.)
+`outfile.ppm` files that were left behind in the repo and in the old archives: whatever the last render was when I saved. Unlabeled, kept so nothing is lost. (Three more `outfile.ppm` copies in the archives were truncated renders and could not be decoded.)
 
 [Historic gallery index](Historic-gallery-2007)
 

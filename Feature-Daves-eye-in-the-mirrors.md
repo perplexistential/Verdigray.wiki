@@ -5,7 +5,7 @@
 <a href="images/2026/movie_daves_eye_loop.gif"><img src="images/2026/movie_daves_eye_loop.gif" width="480" alt="A veined eye behind a glass cornea, bobbing between framed mirrors while the camera circles it, looping."></a>
 <br><sub>The loop, 5 s, 480 px. <a href="images/2026/movie_daves_eye.mp4">Full-size mp4</a> (640 x 640, 24 fps).</sub>
 
-It began as a scene Dave gave the author (`mirror.ray`), rendered in 2007 (below, right). In 2026 it was re-rendered with [path tracing](Feature-Path-tracing-and-filmic-tone), a glass cornea, a veined eye and framed mirrors. The camera orbits once while the eye bobs and the shards drift, so the [movie](Feature-Movies) loops with no seam.
+It began as a scene Dave gave me (`mirror.ray`), rendered in 2007 (below, right). In 2026 it was re-rendered with [path tracing](Feature-Path-tracing-and-filmic-tone), a glass cornea, a veined eye and framed mirrors. The camera orbits once while the eye bobs and the shards drift, so the [movie](Feature-Movies) loops with no seam.
 
 <table>
 <tr>

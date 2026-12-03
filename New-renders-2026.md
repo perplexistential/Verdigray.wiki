@@ -14,7 +14,7 @@ Click any image for the full-size file.
 
 <table>
 <tr>
-<td valign="top" width="50%" align="center"><a href="images/new/desert_1_1000px.png"><img src="images/new/desert_1_1000px.png" width="400" alt="desert_1_1000px"></a><br><sub><b>desert_1_1000px, 1000x1000, 2.1 s</b></sub><br>The author's desert at 1000 px: an engraved pyramid and sphere, refraction, a textured floor and a motion-blurred sun. Scene: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/desert_1_1000px.ray"><code>desert_1_1000px.ray</code></a>. Its hatching changed with the Leister fix: see <a href="Copperplate-engraving-Leister">Copperplate engraving (Leister)</a>.</td>
+<td valign="top" width="50%" align="center"><a href="images/new/desert_1_1000px.png"><img src="images/new/desert_1_1000px.png" width="400" alt="desert_1_1000px"></a><br><sub><b>desert_1_1000px, 1000x1000, 2.1 s</b></sub><br>My desert at 1000 px: an engraved pyramid and sphere, refraction, a textured floor and a motion-blurred sun. Scene: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/desert_1_1000px.ray"><code>desert_1_1000px.ray</code></a>. Its hatching changed with the Leister fix: see <a href="Copperplate-engraving-Leister">Copperplate engraving (Leister)</a>.</td>
 <td valign="top" width="50%" align="center"><a href="images/new/ass4_refract.png"><img src="images/new/ass4_refract.png" width="400" alt="ass4_refract"></a><br><sub><b>ass4_refract, 500x500, 0.4 s</b></sub><br>Copperplate engraving of refracting glass spheres over an engraved block. Scene: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/ass4_refract.ray"><code>ass4_refract.ray</code></a>.</td>
 </tr>
 <tr>

@@ -44,10 +44,10 @@ The final project: hatching lines from stacked 'lamina' planes, line thickness d
 
 <a href="Historic-Desert-scene"><img src="images/historic/desI.png" height="160" alt="The desert scene"></a>
 
-The scene the author kept coming back to: a pyramid, a sunset, glass spheres and a reflective floor. (17 images)
+The scene I kept coming back to: a pyramid, a sunset, glass spheres and a reflective floor. (17 images)
 
 ## [Leftover render outputs](Historic-Leftover-render-outputs)
 
 <a href="Historic-Leftover-render-outputs"><img src="images/historic/lastrender_v1.png" height="160" alt="Leftover render outputs"></a>
 
-`outfile.ppm` files that were left behind in the repo and in the old archives: whatever the last render was when the author saved. (11 images)
+`outfile.ppm` files that were left behind in the repo and in the old archives: whatever the last render was when I saved. (11 images)
