@@ -1,6 +1,6 @@
 # Phong lighting and shading
 
-`2007 (college)` · feature 3 of 33 · [← Spheres and polygons](Feature-Spheres-and-polygons) · [All features](Features) · [Hard shadows →](Feature-Hard-shadows)
+`2007 (college)` · feature 3 of 34 · [← Spheres and polygons](Feature-Spheres-and-polygons) · [All features](Features) · [Hard shadows →](Feature-Hard-shadows)
 
 The same five spheres as before, now with lights. Each sphere shows a smooth bright-to-dark roll and a small shiny highlight, which is what makes a flat disc look like a ball.
 

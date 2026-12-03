@@ -1,6 +1,6 @@
 # Bloom and glare
 
-`2026` · feature 31 of 33 · [← Clearcoat, sheen and soft plastics](Feature-Clearcoat-sheen-and-soft-plastics) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 31 of 34 · [← Clearcoat, sheen and soft plastics](Feature-Clearcoat-sheen-and-soft-plastics) · [All features](Features) · [Dispersion →](Feature-Dispersion)
 
 In [Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors) I loved one glow: the lamp reflected there is square, yet it has a soft, geometric roundness around it. That glow was originally a Phong trick. It was the [Phong highlight](Feature-Phong-lighting-and-shading) of the polished floor, seen in the bottom mirror, so only a surface set up that way could have it. Now it's a real effect: anything bright enough glows, in any scene.
 
@@ -34,4 +34,4 @@ The same settings work from the command line (`--bloom`, `--bloom-radius`, `--bl
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/tools/bloom_sheet.sh"><code>bloom_sheet.sh</code></a> renders the three panels from <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/daves_eye.ray"><code>daves_eye.ray</code></a>; the code is <a href="https://github.com/perplexistential/Verdigray/blob/main/src/bloom.cc"><code>src/bloom.cc</code></a>.
 
 ---
-[← Clearcoat, sheen and soft plastics](Feature-Clearcoat-sheen-and-soft-plastics) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+[← Clearcoat, sheen and soft plastics](Feature-Clearcoat-sheen-and-soft-plastics) · [All features](Features) · [Dispersion →](Feature-Dispersion)

@@ -1,6 +1,6 @@
 # Clearcoat, sheen and soft plastics
 
-`2026` · feature 30 of 33 · [← Studio and sky lighting](Feature-Studio-and-sky-lighting) · [All features](Features) · [Bloom and glare →](Feature-Bloom-and-glare)
+`2026` · feature 30 of 34 · [← Studio and sky lighting](Feature-Studio-and-sky-lighting) · [All features](Features) · [Bloom and glare →](Feature-Bloom-and-glare)
 
 I'm after a Pixar and Disney look, and the materials in those films are mostly not metal or glass. They're toy plastic, car paint, varnished furniture and velvet cushions. Each one is a surface with a second thin layer on top: a shine over a colour, a coat of lacquer over paint or wood, a soft glow along the edges of cloth. So I gave the path tracer those layers.
 
