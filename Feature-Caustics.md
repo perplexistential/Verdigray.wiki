@@ -1,6 +1,6 @@
 # Caustics
 
-`2026` · feature 28 of 30 · [← Penumbra showcase](Feature-Penumbra-showcase) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 28 of 31 · [← Penumbra showcase](Feature-Penumbra-showcase) · [All features](Features) · [Studio and sky lighting →](Feature-Studio-and-sky-lighting)
 
 Glass and wine bend light. A glass of red wine works like a lens: inside its shadow on the cloth, it gathers the lamp's light into a bright, red-tinted patch. That patch is a caustic. Here two lamps throw two shadows that overlap like a Venn diagram, and each one holds its own red light.
 
@@ -27,4 +27,4 @@ caustic_radius 0.06        # how far to look for them (scene units)
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/caustics_wine.ray"><code>caustics_wine.ray</code></a>; the code is <a href="https://github.com/perplexistential/Verdigray/blob/main/src/photon.cc"><code>src/photon.cc</code></a>.
 
 ---
-[← Penumbra showcase](Feature-Penumbra-showcase) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+[← Penumbra showcase](Feature-Penumbra-showcase) · [All features](Features) · [Studio and sky lighting →](Feature-Studio-and-sky-lighting)
