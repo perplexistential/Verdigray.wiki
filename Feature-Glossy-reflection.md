@@ -1,6 +1,6 @@
 # Glossy (blurred) reflection
 
-`2007 (college)` · feature 6 of 42 · [← Mirror reflection](Feature-Mirror-reflection) · [All features](Features) · [Supersampling (anti-aliasing) →](Feature-Supersampling)
+`2007 (college)` · feature 6 of 46 · [← Mirror reflection](Feature-Mirror-reflection) · [All features](Features) · [Supersampling (anti-aliasing) →](Feature-Supersampling)
 
 A real polished surface is rarely a perfect mirror. With `gloss` the reflection smears: sharp near the object, softer farther away.
 

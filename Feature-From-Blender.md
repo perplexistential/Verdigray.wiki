@@ -1,6 +1,6 @@
 # From Blender
 
-`2026` · feature 40 of 42 · [← The cheetah](Feature-The-cheetah) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 40 of 46 · [← The cheetah](Feature-The-cheetah) · [All features](Features) · [Fluorescence →](Feature-Fluorescence)
 
 I wanted to lay a scene out in Blender and render it in my own renderer, so I wrote an exporter. This is one test room twice: Blender's Cycles on the left, my renderer on the right, from the exported files.
 
@@ -29,4 +29,4 @@ Materials built from node graphs and procedural textures don't come across (a sh
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/tools/blender/export_verdigray.py"><code>export_verdigray.py</code></a> is the exporter, and <a href="https://github.com/perplexistential/Verdigray/blob/main/tools/blender/make_test_room.py"><code>make_test_room.py</code></a> builds the test room. The full list of what is supported is in the <a href="https://github.com/perplexistential/Verdigray/blob/main/README.md#from-blender">README</a>.
 
 ---
-[← The cheetah](Feature-The-cheetah) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+[← The cheetah](Feature-The-cheetah) · [All features](Features) · [Fluorescence →](Feature-Fluorescence)

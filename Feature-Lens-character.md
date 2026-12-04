@@ -1,6 +1,6 @@
 # Lens character
 
-`2026` · feature 37 of 42 · [← Iridescence](Feature-Iridescence) · [All features](Features) · [Fire →](Feature-Fire)
+`2026` · feature 37 of 46 · [← Iridescence](Feature-Iridescence) · [All features](Features) · [Fire →](Feature-Fire)
 
 A perfect camera makes a picture that looks computed. A real one leaves its fingerprints: the little lamps behind the table swell into hexagons, the shape of the opening in the lens. Their edges pick up a thin orange or blue fringe, because glass bends each colour a slightly different amount. The corners get darker, and the whole frame carries a fine grain, like film. Now my renderer can do all of that, so a picture feels filmed.
 
