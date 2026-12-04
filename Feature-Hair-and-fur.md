@@ -1,6 +1,6 @@
 # Hair and fur
 
-`2026` · feature 35 of 37 · [← Smoke, steam and light shafts](Feature-Smoke-steam-and-light-shafts) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 35 of 38 · [← Smoke, steam and light shafts](Feature-Smoke-steam-and-light-shafts) · [All features](Features) · [Iridescence →](Feature-Iridescence)
 
 Hair was the last item on my list, and the hardest thing to fake. Everything else in my renderer is a smooth surface: a sphere, a polygon, a mesh. A head of hair is a hundred thousand fibres, each thinner than a pixel. And a fibre doesn't reflect light like a surface does. Light bounces off the outside, goes straight through, or goes in, bounces off the far wall and comes back out. That last path picks up the hair's colour on the way. This is why blonde hair has a white shine *and* a golden one just below it. Now I can grow hair and fur on a sphere, a patch or a mesh, and shade every strand like a real fibre.
 
@@ -62,4 +62,4 @@ end_hair
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/make_hair.py"><code>make_hair.py</code></a> writes the three scenes, and <a href="https://github.com/perplexistential/Verdigray/blob/main/tools/hair_sheet.sh"><code>hair_sheet.sh</code></a> renders them. The code is in <a href="https://github.com/perplexistential/Verdigray/blob/main/src/hair.cc"><code>src/hair.cc</code></a> (the strands) and <a href="https://github.com/perplexistential/Verdigray/blob/main/src/hair_bsdf.h"><code>src/hair_bsdf.h</code></a> (the shading).
 
 ---
-[← Smoke, steam and light shafts](Feature-Smoke-steam-and-light-shafts) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+[← Smoke, steam and light shafts](Feature-Smoke-steam-and-light-shafts) · [All features](Features) · [Iridescence →](Feature-Iridescence)

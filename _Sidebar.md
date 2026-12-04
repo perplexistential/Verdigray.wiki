@@ -38,6 +38,7 @@
     - [Surface relief](Feature-Surface-relief)
     - [Smoke, steam and light shafts](Feature-Smoke-steam-and-light-shafts)
     - [Hair and fur](Feature-Hair-and-fur)
+    - [Iridescence](Feature-Iridescence)
     - [Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors)
     - [The marble bust](Feature-The-marble-bust)
 - [New renders (2026)](New-renders-2026)

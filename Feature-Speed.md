@@ -1,6 +1,6 @@
 # Speed: threads, adaptive sampling, BVH
 
-`2026` · feature 15 of 37 · [← Copperplate engraving](Feature-Copperplate-engraving) · [All features](Features) · [Leister check and fixes →](Feature-Leister-check-and-fixes)
+`2026` · feature 15 of 38 · [← Copperplate engraving](Feature-Copperplate-engraving) · [All features](Features) · [Leister check and fixes →](Feature-Leister-check-and-fixes)
 
 The 2007 tracer needed 20 hours for its biggest picture (the 256-sample desert). In 2026 three changes made it much faster, each checked by comparing the images. The renderer makes the same pictures; it just finds them sooner.
 

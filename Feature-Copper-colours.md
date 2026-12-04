@@ -1,6 +1,6 @@
 # Copper colours
 
-`2026` · feature 17 of 37 · [← Leister check and fixes](Feature-Leister-check-and-fixes) · [All features](Features) · [Render the gallery in one command →](Feature-Render-the-gallery)
+`2026` · feature 17 of 38 · [← Leister check and fixes](Feature-Leister-check-and-fixes) · [All features](Features) · [Render the gallery in one command →](Feature-Render-the-gallery)
 
 Before 2026 an engraving was black lines on white. Now the ink colour, the paper colour and how much the paper shows through the ink are settings, so the same engraving can be printed six ways.
 

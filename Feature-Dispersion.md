@@ -1,6 +1,6 @@
 # Dispersion
 
-`2026` · feature 32 of 37 · [← Bloom and glare](Feature-Bloom-and-glare) · [All features](Features) · [Surface relief →](Feature-Surface-relief)
+`2026` · feature 32 of 38 · [← Bloom and glare](Feature-Bloom-and-glare) · [All features](Features) · [Surface relief →](Feature-Surface-relief)
 
 Glass bends violet light a little more than red. Usually you can't see it, but a prism shows it off: white light goes in and comes out as a rainbow. Until now my glass bent every colour by the same amount. Now it can split light by wavelength, both in the path tracer and in the [caustic](Feature-Caustics) photons it throws onto the table.
 
