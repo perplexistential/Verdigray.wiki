@@ -1,5 +1,9 @@
 # Features
 
+<p align="center"><a href="video/daves_eye_showcase_1080p.mp4"><img src="images/2026/daves_eye_showcase_720p.webp" width="100%" alt="Dave's eye: a floating eyeball among mirror shards and a green pyramid, a rainbow on the stone floor, the camera orbiting once (looping preview; click for the 1080p video)"></a></p>
+
+*In this loop of Dave's eye I show off path tracing under a studio HDRI, a glass cornea, subsurface scattering, clearcoat and soft plastic, thin-film iridescence, a prism's rainbow (dispersion through photon-mapped caustics), a bumped stone floor, bloom and glare, depth of field with hexagonal bokeh, motion blur, vignetting, film grain and chromatic aberration. [Watch it in 1080p](video/daves_eye_showcase_1080p.mp4) (10 s, 23 MB).*
+
 Back to [Home](Home).
 
 This is the story of the ray tracer, one feature at a time, in the order they were built. It starts with the **2007 college ray tracer** (an Advanced Computer Graphics course project): rays, spheres, lighting and shading, then reflection, glass, blur, textures and finally the copperplate engraving. Then come the **2026 additions**: speed, colour, movies, 3D models, soft shadows, lens blur, marble, stippling, path tracing with a filmic tone curve, fog, a penumbra showcase, caustics, studio and sky lighting, clearcoat, sheen and soft plastics, bloom and glare, dispersion, surface relief, smoke, steam and light shafts, hair and fur, iridescence, lens character, fire, a cheetah at golden hour, an exporter from Blender, fluorescence under a blacklight, lamps with real spectra, metamerism, light absorbed by wavelength and mixing paints, and Dave's eye in the mirrors. Each page is short and picture-first. Start at [Rays and the camera](Feature-Rays-and-camera) and use *Next* to walk through all 46.
