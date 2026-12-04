@@ -1,6 +1,6 @@
 # Dispersion
 
-`2026` · feature 32 of 34 · [← Bloom and glare](Feature-Bloom-and-glare) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 32 of 35 · [← Bloom and glare](Feature-Bloom-and-glare) · [All features](Features) · [Surface relief →](Feature-Surface-relief)
 
 Glass bends violet light a little more than red. Usually you can't see it, but a prism shows it off: white light goes in and comes out as a rainbow. Until now my glass bent every colour by the same amount. Now it can split light by wavelength, both in the path tracer and in the [caustic](Feature-Caustics) photons it throws onto the table.
 
@@ -43,4 +43,4 @@ It works only with path tracing; the Whitted renderer ignores it. Scenes without
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/make_dispersion.py"><code>make_dispersion.py</code></a> writes the prism, the gem and the three scenes, and <a href="https://github.com/perplexistential/Verdigray/blob/main/tools/dispersion_sheet.sh"><code>dispersion_sheet.sh</code></a> renders them. The code is <a href="https://github.com/perplexistential/Verdigray/blob/main/src/spectrum.h"><code>src/spectrum.h</code></a>.
 
 ---
-[← Bloom and glare](Feature-Bloom-and-glare) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+[← Bloom and glare](Feature-Bloom-and-glare) · [All features](Features) · [Surface relief →](Feature-Surface-relief)

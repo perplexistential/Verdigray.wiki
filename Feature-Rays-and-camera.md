@@ -1,6 +1,6 @@
 # Rays and the camera
 
-`2007 (college)` · feature 1 of 34 · [← Features](Features) · [All features](Features) · [Spheres and polygons →](Feature-Spheres-and-polygons)
+`2007 (college)` · feature 1 of 35 · [← Features](Features) · [All features](Features) · [Spheres and polygons →](Feature-Spheres-and-polygons)
 
 A ray tracer starts here: for every pixel of the picture, shoot a ray out of the eye, through that pixel, into the scene. The nearest thing the ray hits decides the colour. Nothing else yet: no light, no shading, so each sphere is one flat colour.
 

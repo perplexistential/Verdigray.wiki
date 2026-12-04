@@ -1,6 +1,6 @@
 # Hard shadows
 
-`2007 (college)` · feature 4 of 34 · [← Phong lighting and shading](Feature-Phong-lighting-and-shading) · [All features](Features) · [Mirror reflection →](Feature-Mirror-reflection)
+`2007 (college)` · feature 4 of 35 · [← Phong lighting and shading](Feature-Phong-lighting-and-shading) · [All features](Features) · [Mirror reflection →](Feature-Mirror-reflection)
 
 Objects now throw shadows. The shadow edges are sharp, because the light is a single point.
 

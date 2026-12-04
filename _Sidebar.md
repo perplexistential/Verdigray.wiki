@@ -35,6 +35,7 @@
     - [Clearcoat, sheen and soft plastics](Feature-Clearcoat-sheen-and-soft-plastics)
     - [Bloom and glare](Feature-Bloom-and-glare)
     - [Dispersion](Feature-Dispersion)
+    - [Surface relief](Feature-Surface-relief)
     - [Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors)
     - [The marble bust](Feature-The-marble-bust)
 - [New renders (2026)](New-renders-2026)
