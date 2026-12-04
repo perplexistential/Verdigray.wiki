@@ -1,6 +1,6 @@
 # OBJ meshes
 
-`2026` · feature 20 of 35 · [← Movies](Feature-Movies) · [All features](Features) · [Soft shadows (area lights) →](Feature-Soft-shadows)
+`2026` · feature 20 of 36 · [← Movies](Feature-Movies) · [All features](Features) · [Soft shadows (area lights) →](Feature-Soft-shadows)
 
 Until 2026 every object was a sphere or a hand-written polygon list. Now a scene can load a standard `.obj` model, so scanned statues and anything from a 3D package can be rendered, or engraved.
 

@@ -1,6 +1,6 @@
 # Image textures
 
-`2007 (college)` · feature 10 of 35 · [← Refraction (glass)](Feature-Refraction) · [All features](Features) · [Frosted (blurred) refraction →](Feature-Frosted-refraction)
+`2007 (college)` · feature 10 of 36 · [← Refraction (glass)](Feature-Refraction) · [All features](Features) · [Frosted (blurred) refraction →](Feature-Frosted-refraction)
 
 A material can take its colour from a photo or any picture, so a plain ball becomes a globe.
 

@@ -1,6 +1,6 @@
 # Dave's eye in the mirrors
 
-`2026` · feature 34 of 35 · [← Surface relief](Feature-Surface-relief) · [All features](Features) · [The marble bust (finale) →](Feature-The-marble-bust)
+`2026` · feature 35 of 36 · [← Smoke, steam and light shafts](Feature-Smoke-steam-and-light-shafts) · [All features](Features) · [The marble bust (finale) →](Feature-The-marble-bust)
 
 <a href="images/2026/movie_daves_eye_loop.gif"><img src="images/2026/movie_daves_eye_loop.gif" width="480" alt="A veined eye behind a glass cornea, bobbing between framed mirrors while the camera circles it, looping."></a>
 <br><sub>The loop, 5 s, 480 px. <a href="images/2026/movie_daves_eye.mp4">Full-size mp4</a> (640 x 640, 24 fps).</sub>
@@ -17,4 +17,4 @@ It began as a scene Dave gave me (`mirror.ray`), rendered in 2007 (below, right)
 Scenes: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/daves_eye.ray"><code>daves_eye.ray</code></a> (the still) and <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/movie_daves_eye.ray"><code>movie_daves_eye.ray</code></a> (the movie). The 2007 original is <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/mirror.ray"><code>mirror.ray</code></a>.
 
 ---
-[← Surface relief](Feature-Surface-relief) · [All features](Features) · [The marble bust (finale) →](Feature-The-marble-bust)
+[← Smoke, steam and light shafts](Feature-Smoke-steam-and-light-shafts) · [All features](Features) · [The marble bust (finale) →](Feature-The-marble-bust)

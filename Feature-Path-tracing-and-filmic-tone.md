@@ -1,6 +1,6 @@
 # Path tracing and filmic tone
 
-`2026` · feature 25 of 35 · [← Stippling](Feature-Stippling) · [All features](Features) · [Fog →](Feature-Fog)
+`2026` · feature 25 of 36 · [← Stippling](Feature-Stippling) · [All features](Features) · [Fog →](Feature-Fog)
 
 The original ray tracer fakes the light that bounces around a room. The path tracer follows it: colour bleeds from wall to wall, and the corners fill in. A filmic tone curve then keeps the bright parts from burning out.
 

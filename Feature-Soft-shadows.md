@@ -1,6 +1,6 @@
 # Soft shadows (area lights)
 
-`2026` · feature 21 of 35 · [← OBJ meshes](Feature-OBJ-meshes) · [All features](Features) · [Depth of field →](Feature-Depth-of-field)
+`2026` · feature 21 of 36 · [← OBJ meshes](Feature-OBJ-meshes) · [All features](Features) · [Depth of field →](Feature-Depth-of-field)
 
 [Hard shadows](Feature-Hard-shadows) come from a light with no size. Real lights have size, so real shadows fade at the edges (the *penumbra*). With a sized light the shadows soften, and in an engraving the line weight fades with them.
 

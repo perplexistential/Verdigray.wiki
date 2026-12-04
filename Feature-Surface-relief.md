@@ -1,6 +1,6 @@
 # Surface relief
 
-`2026` · feature 33 of 35 · [← Dispersion](Feature-Dispersion) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 33 of 36 · [← Dispersion](Feature-Dispersion) · [All features](Features) · [Smoke, steam and light shafts →](Feature-Smoke-steam-and-light-shafts)
 
 Real surfaces are rough: brick has deep mortar lines, bark has ridges and cracks, and hammered copper is covered in little dents. Until now my surfaces were perfectly smooth, with a picture painted on them at most. Now they can have bumps and grooves that catch a low, raking light, in three ways: a normal map that fools the lighting, a bump from a procedural pattern, and real displacement that moves the geometry.
 
@@ -63,4 +63,4 @@ Scenes without any of these render exactly as before.
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/make_surface_relief.py"><code>make_surface_relief.py</code></a> writes the models and the six scenes, and <a href="https://github.com/perplexistential/Verdigray/blob/main/tools/surface_relief_sheet.sh"><code>surface_relief_sheet.sh</code></a> renders them. The code is in <a href="https://github.com/perplexistential/Verdigray/blob/main/src/image_texture.h"><code>src/image_texture.h</code></a> and <a href="https://github.com/perplexistential/Verdigray/blob/main/src/mesh.cc"><code>src/mesh.cc</code></a>.
 
 ---
-[← Dispersion](Feature-Dispersion) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+[← Dispersion](Feature-Dispersion) · [All features](Features) · [Smoke, steam and light shafts →](Feature-Smoke-steam-and-light-shafts)
