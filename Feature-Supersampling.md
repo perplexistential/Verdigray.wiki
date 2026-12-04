@@ -1,6 +1,6 @@
 # Supersampling (anti-aliasing)
 
-`2007 (college)` · feature 7 of 40 · [← Glossy (blurred) reflection](Feature-Glossy-reflection) · [All features](Features) · [Motion blur →](Feature-Motion-blur)
+`2007 (college)` · feature 7 of 41 · [← Glossy (blurred) reflection](Feature-Glossy-reflection) · [All features](Features) · [Motion blur →](Feature-Motion-blur)
 
 With one ray per pixel, edges look like stairs and glossy blur looks like static. Shooting many rays per pixel and averaging them fixes both.
 

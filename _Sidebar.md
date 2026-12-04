@@ -40,6 +40,7 @@
     - [Hair and fur](Feature-Hair-and-fur)
     - [Iridescence](Feature-Iridescence)
     - [Lens character](Feature-Lens-character)
+    - [Fire](Feature-Fire)
     - [The cheetah](Feature-The-cheetah)
     - [Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors)
     - [The marble bust](Feature-The-marble-bust)

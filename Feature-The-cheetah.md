@@ -1,6 +1,6 @@
 # The cheetah
 
-`2026` · feature 38 of 40 · [← Lens character](Feature-Lens-character) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 39 of 41 · [← Fire](Feature-Fire) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
 
 I wanted to know if my renderer could make something abstract, elegant and pretty: a cheetah sitting and looking towards the horizon in Africa. Here it is, high on a rock at golden hour, with the sun low over the acacias and the dry grass lit from behind.
 
@@ -19,4 +19,4 @@ I built it all from code, with no downloaded model or photograph. The cheetah is
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/make_cheetah.py"><code>make_cheetah.py</code></a> builds the scene, and <a href="https://github.com/perplexistential/Verdigray/blob/main/tools/cheetah_hero.sh"><code>cheetah_hero.sh</code></a> renders it.
 
 ---
-[← Lens character](Feature-Lens-character) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+[← Fire](Feature-Fire) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
