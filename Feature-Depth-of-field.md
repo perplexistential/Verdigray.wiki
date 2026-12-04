@@ -1,6 +1,6 @@
 # Depth of field
 
-`2026` · feature 22 of 36 · [← Soft shadows (area lights)](Feature-Soft-shadows) · [All features](Features) · [Subsurface scattering →](Feature-Subsurface-scattering)
+`2026` · feature 22 of 37 · [← Soft shadows (area lights)](Feature-Soft-shadows) · [All features](Features) · [Subsurface scattering →](Feature-Subsurface-scattering)
 
 Photographers blur the foreground and background to pull the eye to the subject. A lens with an aperture does it here too. The far points of light turn into soft discs (bokeh), and with `aperture_blades 6` the discs become hexagons.
 

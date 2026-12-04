@@ -1,6 +1,6 @@
 # Caustics
 
-`2026` · feature 28 of 36 · [← Penumbra showcase](Feature-Penumbra-showcase) · [All features](Features) · [Studio and sky lighting →](Feature-Studio-and-sky-lighting)
+`2026` · feature 28 of 37 · [← Penumbra showcase](Feature-Penumbra-showcase) · [All features](Features) · [Studio and sky lighting →](Feature-Studio-and-sky-lighting)
 
 Glass and wine bend light. A glass of red wine works like a lens: inside its shadow on the cloth, it gathers the lamp's light into a bright, red-tinted patch. That patch is a caustic. Here two lamps throw two shadows that overlap like a Venn diagram, and each one holds its own red light.
 

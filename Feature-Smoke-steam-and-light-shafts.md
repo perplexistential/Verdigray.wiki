@@ -1,6 +1,6 @@
 # Smoke, steam and light shafts
 
-`2026` · feature 34 of 36 · [← Surface relief](Feature-Surface-relief) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 34 of 37 · [← Surface relief](Feature-Surface-relief) · [All features](Features) · [Hair and fur →](Feature-Hair-and-fur)
 
 My [fog](Feature-Fog) was the same everywhere: an even haze that filled the whole scene. Real air isn't like that. Steam curls up off a cup of tea and thins out as it rises. A cloud is thick in the middle, ragged at the edges, and dark underneath where it shades itself. Now I can put a patch of uneven smoke, steam or cloud anywhere in a scene. And because haze is now worth looking at, I added spotlights and lit it with beams: sun through window slats, and a stage light's cone.
 
@@ -54,4 +54,4 @@ Scenes without any of these render exactly as before.
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/make_volumes.py"><code>make_volumes.py</code></a> writes the cup and the four scenes, and <a href="https://github.com/perplexistential/Verdigray/blob/main/tools/volumes_sheet.sh"><code>volumes_sheet.sh</code></a> renders them. The code is in <a href="https://github.com/perplexistential/Verdigray/blob/main/src/volume.cc"><code>src/volume.cc</code></a> and <a href="https://github.com/perplexistential/Verdigray/blob/main/src/path.cc"><code>src/path.cc</code></a>.
 
 ---
-[← Surface relief](Feature-Surface-relief) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+[← Surface relief](Feature-Surface-relief) · [All features](Features) · [Hair and fur →](Feature-Hair-and-fur)
