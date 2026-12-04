@@ -1,6 +1,6 @@
 # Silhouette edges
 
-`2007 (college)` · feature 13 of 41 · [← Tone shading](Feature-Tone-shading) · [All features](Features) · [Copperplate engraving →](Feature-Copperplate-engraving)
+`2007 (college)` · feature 13 of 42 · [← Tone shading](Feature-Tone-shading) · [All features](Features) · [Copperplate engraving →](Feature-Copperplate-engraving)
 
 Black lines trace the outline of the spheres and the slabs. With tone shading, it makes a picture look drawn rather than photographed, and the outline is what the copperplate engravings use to keep shapes crisp.
 
