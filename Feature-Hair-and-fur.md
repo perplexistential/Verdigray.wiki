@@ -2,6 +2,8 @@
 
 `2026` · feature 35 of 38 · [← Smoke, steam and light shafts](Feature-Smoke-steam-and-light-shafts) · [All features](Features) · [Iridescence →](Feature-Iridescence)
 
+<p align="center"><a href="images/2026/hair-fur-creature.png"><img src="images/2026/hair-fur-creature.png" width="600" alt="A small fox-like animal made of furry cubes, sitting on a tan paper backdrop. It has a russet orange back, a cream muzzle, chest, paws and tail tip, dark tufts on its square ears, a black nose and two round glossy black eyes. Its bushy tail curls out to one side and it casts a soft shadow."></a><br><sub>I built this little fox from 15 cubes and covered every one in fur, 106,700 strands in all, because fur doesn't have to grow on a ball.</sub></p>
+
 Hair was the last item on my list, and the hardest thing to fake. Everything else in my renderer is a smooth surface: a sphere, a polygon, a mesh. A head of hair is a hundred thousand fibres, each thinner than a pixel. And a fibre doesn't reflect light like a surface does. Light bounces off the outside, goes straight through, or goes in, bounces off the far wall and comes back out. That last path picks up the hair's colour on the way. This is why blonde hair has a white shine *and* a golden one just below it. Now I can grow hair and fur on a sphere, a patch or a mesh, and shade every strand like a real fibre.
 
 <table>
