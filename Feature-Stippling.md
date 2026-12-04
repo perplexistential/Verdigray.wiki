@@ -1,6 +1,6 @@
 # Stippling
 
-`2026` · feature 24 of 39 · [← Subsurface scattering](Feature-Subsurface-scattering) · [All features](Features) · [Path tracing and filmic tone →](Feature-Path-tracing-and-filmic-tone)
+`2026` · feature 24 of 40 · [← Subsurface scattering](Feature-Subsurface-scattering) · [All features](Features) · [Path tracing and filmic tone →](Feature-Path-tracing-and-filmic-tone)
 
 The other classic ink technique. Where an engraving uses lines, a stipple uses dots, bigger and closer together where it is dark.
 

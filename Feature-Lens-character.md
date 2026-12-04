@@ -1,6 +1,6 @@
 # Lens character
 
-`2026` · feature 37 of 39 · [← Iridescence](Feature-Iridescence) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 37 of 40 · [← Iridescence](Feature-Iridescence) · [All features](Features) · [The cheetah →](Feature-The-cheetah)
 
 A perfect camera makes a picture that looks computed. A real one leaves its fingerprints: the little lamps behind the table swell into hexagons, the shape of the opening in the lens. Their edges pick up a thin orange or blue fringe, because glass bends each colour a slightly different amount. The corners get darker, and the whole frame carries a fine grain, like film. Now my renderer can do all of that, so a picture feels filmed.
 
@@ -50,4 +50,4 @@ There is also `lens_distortion`, which bends straight lines into a barrel or a p
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/make_lens.py"><code>make_lens.py</code></a> writes the scene, and <a href="https://github.com/perplexistential/Verdigray/blob/main/tools/lens_sheet.sh"><code>lens_sheet.sh</code></a> renders it. The code is in <a href="https://github.com/perplexistential/Verdigray/blob/main/src/lens.cc"><code>src/lens.cc</code></a>.
 
 ---
-[← Iridescence](Feature-Iridescence) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+[← Iridescence](Feature-Iridescence) · [All features](Features) · [The cheetah →](Feature-The-cheetah)
