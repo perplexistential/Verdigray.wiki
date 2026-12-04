@@ -1,5 +1,9 @@
 # Verdigray
 
+<p align="center"><a href="video/daves_eye_showcase_1080p.mp4"><img src="images/2026/daves_eye_showcase_720p.webp" width="100%" alt="Dave's eye: a floating eyeball among mirror shards and a green pyramid, a rainbow on the stone floor, the camera orbiting once (looping preview; click for the 1080p video)"></a></p>
+
+*In this loop of Dave's eye I show off path tracing under a studio HDRI, a glass cornea, subsurface scattering, clearcoat and soft plastic, thin-film iridescence, a prism's rainbow (dispersion through photon-mapped caustics), a bumped stone floor, bloom and glare, depth of field with hexagonal bokeh, motion blur, vignetting, film grain and chromatic aberration. [Watch it in 1080p](video/daves_eye_showcase_1080p.mp4) (10 s, 23 MB).*
+
 <table>
 <tr>
 <td align="center" width="33%"><a href="images/2026/marble_bust_hero.png"><img src="images/2026/marble_bust_hero.png" width="300" alt="marble bust"></a><br><sub>Marble</sub></td>
