@@ -4,51 +4,67 @@
 
 My [smoke and steam](Feature-Smoke-steam-and-light-shafts) only took light in. Now it can give light out, like a flame. The bottom of a fire is hot and glows yellow-white; higher up the gas cools to orange, then red, then stops glowing and drifts away as dark smoke. The flames light the logs, the ground and the smoke above them, and in a movie they lick and flicker.
 
-<p align="center"><a href="images/2026/fire-campfire-loop.gif"><img src="images/2026/fire-campfire-loop.gif" width="480" alt="A looping animation of a small campfire at dusk: orange flames lick up from a teepee of dark logs in a ring of stones, a grey column of smoke rises into a purple sky, and the ground around the fire flickers with orange light."></a><br><sub>A campfire at dusk, two seconds, looping. 48 frames at 480x480, about 15 s each on 8 threads.</sub></p>
+<p align="center"><a href="images/2026/fire-campfire-loop.gif"><img src="images/2026/fire-campfire-loop.gif" width="480" alt="A looping animation of a campfire at dusk: thin yellow and orange ribbons of flame rise from a teepee of logs over glowing coals in a ring of stones, tearing off in red tips, with smoke drifting up into a deep blue sky and flickering orange light on the ground."></a><br><sub>A campfire at dusk, two seconds, looping. 24 frames, cross-faded from 48 rendered at 320x320, about 29 s each on 8 threads.</sub></p>
 
 <table>
 <tr>
-<td valign="top" align="center" width="50%"><a href="images/2026/fire-campfire.png"><img src="images/2026/fire-campfire.png" width="390" alt="A still of the campfire: five thick dark logs leaning together in a ring of stones, red-orange flames between them, a column of smoke above, and the ground lit orange near the fire, fading into darkness further out."></a><br><sub>The campfire: the light falls off with distance across the ground, and the logs cast shadows. 16 s.</sub></td>
-<td valign="top" align="center" width="50%"><a href="images/2026/fire-candle.png"><img src="images/2026/fire-candle.png" width="390" alt="A candle on a dark wooden table beside a cream cup. The flame is a teardrop, yellow-white in the middle and orange at its tip, with a little blue at its base and a soft glow around it. The wax, the cup and the table are lit warmly; the candle throws a dark circle of shadow around its own foot."></a><br><sub>A candle on a dark table: a teardrop flame with a blue base and a soft glow. 18 s.</sub></td>
+<td valign="top" align="center" width="50%"><a href="images/2026/fire-campfire.png"><img src="images/2026/fire-campfire.png" width="390" alt="A still of the campfire: tall folded ribbons of yellow-orange flame rise from leaning logs, with glowing coals beneath, a ring of lit stones around, smoke above against a blue dusk sky, and orange light on the ground fading into darkness."></a><br><sub>The campfire: ribbons of flame, and firelight on the logs, the stones and the ground. 84 s.</sub></td>
+<td valign="top" align="center" width="50%"><a href="images/2026/fire-candle.png"><img src="images/2026/fire-candle.png" width="390" alt="A candle on a dark wooden table beside a cream cup. The flame is a teardrop, yellow-white in the middle and orange at its tip, with a little blue at its base and a soft glow around it. The wax, the cup and the table are lit warmly; the candle throws a dark circle of shadow around its own foot."></a><br><sub>A candle on a dark table: a teardrop flame with a blue base and a soft glow. 16 s.</sub></td>
 </tr>
 </table>
 
 The two side by side, as rendered: [fire.png](images/2026/fire.png).
 
+## Ribbons
+
+My first fire was a red puff; real fire has ribbons. I put my old render beside photos of real campfires: their flames are thin upright sheets, yellow-white low down, tearing off in orange and red tips, and they light everything around them.
+
+<p align="center"><a href="images/2026/fire-vs-ref.png"><img src="images/2026/fire-vs-ref.png" width="800" alt="A comparison sheet: three photographs of real campfires on top, and below them my old render, a dim round red glow among black logs, beside my new one, with tall yellow-orange ribbons of flame and lit logs, stones and ground."></a><br><sub>Top: three real campfires. Bottom: my old fire and my new one. Photos from Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:A_campfire_in_the_mountains.jpg">A campfire in the mountains</a> by Dudley (public domain), <a href="https://commons.wikimedia.org/wiki/File:Fire_and_logs_at_night_(Unsplash).jpg">Fire and logs at night</a> by Sandis Helvigs (CC0) and <a href="https://commons.wikimedia.org/wiki/File:Campfire_at_La_Serrana_Eco_Farm_and_Hostel,_near_Salento,_Qu%C3%ADndio,_Colombia_(Unsplash).jpg">Campfire at La Serrana Eco Farm</a> by Dan Gold (CC0).</sub></p>
+
 ## How it works
 
-**Heat, not paint.** I don't colour the flames by hand. Each fire has a temperature at its base and at its top, and the heat falls off as the gas rises and toward its sides, so a flame comes to a point. The same noise that shapes the smoke pushes tongues of heat up into the cooler air. Moving the noise over time is what makes the flames lick and rise.
+**Heat, not paint.** I don't paint the flames by hand. Each fire has a temperature at its base and at its top, and the heat falls off as the gas rises and toward its sides, so a flame comes to a point.
+
+**Thin sheets, not clouds.** A real flame glows where fuel meets air, in a thin skin that folds and twists. So I keep the glowing gas only where the noise is close to one particular value, which leaves thin curved sheets. I stretch the noise upward so the sheets stand like ribbons, tear their tops with a second, coarser noise, and move it all upward over time. For the look, I run this campfire hotter (2400 kelvin at the base) than a real wood fire.
 
 **Colour from physics.** The colour at each point is the colour of a glowing hot object at that temperature: Planck's law, run through the curves for how the eye sees colour. Around 1000 kelvin that is a deep orange-red, around 2000 kelvin a candle's yellow-orange, and around 6500 kelvin white. My numbers match Mitchell Charity's well-known table of blackbody colours. Brightness rises steeply with temperature, so the hot core outshines the cooler tips, and below about 800 kelvin the gas stops glowing and is just smoke.
 
-**Lighting the scene.** A path tracer would find a small fire only now and then, when a bounce happens to hit it, so everything near the fire came out speckled. Instead I put a small light inside the fire, the same colour as the flame, and let it light the scene. I count the flame's own glow only where that light can't stand in for it, so nothing is lit twice. My lights used to give the same light at any distance, which made the ground as bright a metre away as right beside the fire. Now a light can fall off with distance, as real light does.
+**Lighting the scene.** A path tracer would find a small fire only now and then, when a bounce happens to hit it, so everything near the fire came out speckled. Instead I put a small light inside the fire, coloured like a flame, and let it light the scene. A second, weaker one just in front of the logs is my cheat to light the side facing the camera. I count the flame's own glow only where that light can't stand in for it, so nothing is lit twice. My lights used to give the same light at any distance, which made the ground as bright a metre away as right beside the fire. Now a light can fall off with distance, as real light does.
 
 **Not everything is a blackbody.** A real candle flame is blue at the bottom, where the gas burns cleanly. A glowing hot object is never blue, so that blue is a second, tiny glowing volume of its own.
 
 **A loop that doesn't jump.** The noise drifts on forever and never comes back to where it started, so two seconds of it doesn't loop. I render four seconds and fade the second half into the first, so the end of the loop meets its start.
 
-**One catch.** At first I made the log ends glow too, as glowing surfaces. Inside the flames they came out as a flat white patch, so now they are plain orange, lit up by the fire beside them.
+**One catch.** At first I made the log ends glow too, as glowing surfaces. Inside the flames they came out as a flat white patch. In the new fire the flames no longer scatter any light themselves, and the coals and log ends glow faintly without those patches.
 
 ## In the scene file
 
 ```
 begin_volume
-  box -0.34 0.0 -0.34  0.34 1.0 0.34
-  density 10
-  density_noise 4.5 4 1.1
-  offset 0 {-1.9*t} 0          # in a movie: the flames rise
+  box -0.42 0.07 -0.42  0.42 1.42 0.42
+  density 40
+  albedo 0 0 0
+  density_noise 7.4 2 0.85
+  noise_stretch 1 0.33 1       # draw the noise out upward
+  flame_sheet 0.58 0.045 0.004 # glow only near this noise value: thin sheets
+  density_threshold 0.30       # tear the tops into separate licks
+  offset 0 {-2.1*t} {0.45*t}   # in a movie: the ribbons rise and fold
   edge_falloff 1
-  temperature 1950 500         # kelvin at the base and the top
-  temperature_noise 0.3        # how far the noise pushes the flames up
-  emission 14 14 14            # brightness
+  height_falloff 0.75
+  taper 0.05
+  taper_top 0.60               # narrower toward the top
+  temperature 2400 1000        # kelvin at the base and the top
+  temperature_noise 0.4
+  emission 13 13 13            # brightness
   light_proxy                  # a light inside lights the scene for it
 end_volume
 
 begin_light
-  position 0 0.38 0
-  radius 0.16
-  blackbody 1800 8             # the colour of an 1800 K flame, times 8
-  falloff 1                    # darker with distance: 8 is its light 1 m away
+  position 0 0.46 0
+  radius 0.17
+  blackbody 2050 9             # the colour of a 2050 K flame, times 9
+  falloff 1                    # darker with distance: 9 is its light 1 m away
+  shadow_samples 2
 end_light
 ```
 
