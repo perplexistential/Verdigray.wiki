@@ -1,6 +1,6 @@
 # Iridescence
 
-`2026` · feature 36 of 38 · [← Hair and fur](Feature-Hair-and-fur) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 36 of 39 · [← Hair and fur](Feature-Hair-and-fur) · [All features](Features) · [Lens character →](Feature-Lens-character)
 
 Some colours aren't made by pigment at all. A soap bubble is clear water, and an oil slick is clear oil on a dark puddle, yet both swirl with rainbows that shift as you move your head. The colour comes from thickness. The film is only a few hundred nanometres thick, about the size of a wavelength of light. Light bounces off its top and off its bottom, and the two reflections overlap. Where they line up, a colour gets stronger. Where they cancel, it disappears. Which colour wins depends on how thick the film is and on the angle you look from. This is called thin-film interference. Now my renderer can put such a film on glass, on metal, on plastic and on a clearcoat.
 
@@ -60,4 +60,4 @@ The film goes on the top layer: the clearcoat if there is one, otherwise the met
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/make_iridescence.py"><code>make_iridescence.py</code></a> writes the three scenes, and <a href="https://github.com/perplexistential/Verdigray/blob/main/tools/iridescence_sheet.sh"><code>iridescence_sheet.sh</code></a> renders them. The code is in <a href="https://github.com/perplexistential/Verdigray/blob/main/src/thin_film.h"><code>src/thin_film.h</code></a>, and the check is <a href="https://github.com/perplexistential/Verdigray/blob/main/tools/thin_film_check.cc"><code>tools/thin_film_check.cc</code></a>.
 
 ---
-[← Hair and fur](Feature-Hair-and-fur) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+[← Hair and fur](Feature-Hair-and-fur) · [All features](Features) · [Lens character →](Feature-Lens-character)

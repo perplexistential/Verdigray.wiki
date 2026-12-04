@@ -1,6 +1,6 @@
 # Surface relief
 
-`2026` · feature 33 of 38 · [← Dispersion](Feature-Dispersion) · [All features](Features) · [Smoke, steam and light shafts →](Feature-Smoke-steam-and-light-shafts)
+`2026` · feature 33 of 39 · [← Dispersion](Feature-Dispersion) · [All features](Features) · [Smoke, steam and light shafts →](Feature-Smoke-steam-and-light-shafts)
 
 Real surfaces are rough: brick has deep mortar lines, bark has ridges and cracks, and hammered copper is covered in little dents. Until now my surfaces were perfectly smooth, with a picture painted on them at most. Now they can have bumps and grooves that catch a low, raking light, in three ways: a normal map that fools the lighting, a bump from a procedural pattern, and real displacement that moves the geometry.
 
