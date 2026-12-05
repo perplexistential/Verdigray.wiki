@@ -1,6 +1,6 @@
 # Absorption and mixing paints
 
-`2026` · feature 44 of 46 · [← Metamerism](Feature-Metamerism) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
+`2026` · feature 44 of 47 · [← Metamerism](Feature-Metamerism) · [All features](Features) · [Dave's eye in the mirrors →](Feature-Daves-eye-in-the-mirrors)
 
 Two more things that depend on wavelength. Water and coloured glass take some colours out of light and let others through, and paints mix by taking colours away, not by adding them.
 

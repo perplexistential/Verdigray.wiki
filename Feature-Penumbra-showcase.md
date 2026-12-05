@@ -1,6 +1,6 @@
 # Penumbra showcase
 
-`2026` · feature 27 of 46 · [← Fog](Feature-Fog) · [All features](Features) · [Caustics →](Feature-Caustics)
+`2026` · feature 27 of 47 · [← Fog](Feature-Fog) · [All features](Features) · [Caustics →](Feature-Caustics)
 
 Look at the long shadows on the cloth. Where an object touches the table, its shadow is sharp. Further out, the same shadow gets softer, until the far end is a faint blur. That is what a real window does, and it is what a sized light gives you.
 

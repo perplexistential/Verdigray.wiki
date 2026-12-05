@@ -1,6 +1,6 @@
 # Hair and fur
 
-`2026` · feature 35 of 46 · [← Smoke, steam and light shafts](Feature-Smoke-steam-and-light-shafts) · [All features](Features) · [Iridescence →](Feature-Iridescence)
+`2026` · feature 35 of 47 · [← Smoke, steam and light shafts](Feature-Smoke-steam-and-light-shafts) · [All features](Features) · [Iridescence →](Feature-Iridescence)
 
 <p align="center"><a href="images/2026/hair-fur-creature.png"><img src="images/2026/hair-fur-creature.png" width="600" alt="A small fox-like animal made of furry cubes, sitting on a tan paper backdrop. It has a russet orange back, a cream muzzle, chest, paws and tail tip, dark tufts on its square ears, a black nose and two round glossy black eyes. Its bushy tail curls out to one side and it casts a soft shadow."></a><br><sub>I built this little fox from 15 cubes and covered every one in fur, 106,700 strands in all, because fur doesn't have to grow on a ball.</sub></p>
 

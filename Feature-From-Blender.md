@@ -1,6 +1,6 @@
 # From Blender
 
-`2026` · feature 40 of 46 · [← The cheetah](Feature-The-cheetah) · [All features](Features) · [Fluorescence →](Feature-Fluorescence)
+`2026` · feature 40 of 47 · [← The cheetah](Feature-The-cheetah) · [All features](Features) · [Fluorescence →](Feature-Fluorescence)
 
 I wanted to lay a scene out in Blender and render it in my own renderer, so I wrote an exporter. This is one test room twice: Blender's Cycles on the left, my renderer on the right, from the exported files.
 

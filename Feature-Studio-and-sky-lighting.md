@@ -1,6 +1,6 @@
 # Studio and sky lighting
 
-`2026` · feature 29 of 46 · [← Caustics](Feature-Caustics) · [All features](Features) · [Clearcoat, sheen and soft plastics →](Feature-Clearcoat-sheen-and-soft-plastics)
+`2026` · feature 29 of 47 · [← Caustics](Feature-Caustics) · [All features](Features) · [Clearcoat, sheen and soft plastics →](Feature-Clearcoat-sheen-and-soft-plastics)
 
 Until now my scenes were lit by a few lamps I placed by hand, against a plain coloured background. The animation studios light their characters differently: with a photograph of a whole surrounding, a photo studio with its softboxes, or an open sky with the sun. Every direction in that photo is a light. Metal and glass reflect it, so the gold spheres show the studio's windows, the chrome shows clouds, and the objects sit in the light as if they were really there.
 

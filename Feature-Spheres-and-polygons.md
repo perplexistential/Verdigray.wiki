@@ -1,6 +1,6 @@
 # Spheres and polygons
 
-`2007 (college)` · feature 2 of 46 · [← Rays and the camera](Feature-Rays-and-camera) · [All features](Features) · [Phong lighting and shading →](Feature-Phong-lighting-and-shading)
+`2007 (college)` · feature 2 of 47 · [← Rays and the camera](Feature-Rays-and-camera) · [All features](Features) · [Phong lighting and shading →](Feature-Phong-lighting-and-shading)
 
 Two kinds of shape: round ones and flat-sided ones. Spheres give the glossy balls in nearly every picture. Polygons give the slabs, the cubes and the pyramids.
 
