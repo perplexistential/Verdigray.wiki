@@ -1,6 +1,6 @@
 # Fluorescence
 
-`2026` · feature 41 of 47 · [← From Blender](Feature-From-Blender) · [All features](Features) · [Lamps with real spectra →](Feature-Lamps-with-real-spectra)
+`2026` · feature 41 of 48 · [← From Blender](Feature-From-Blender) · [All features](Features) · [Lamps with real spectra →](Feature-Lamps-with-real-spectra)
 
 Some things glow. A highlighter pen looks brighter than white paper, and under a blacklight it shines. The dye takes in light the eye can't use (ultraviolet, or blue) and gives it back out as a band of a longer wavelength. Until now my renderer could only reflect light, never change its colour. Now a surface can fluoresce.
 

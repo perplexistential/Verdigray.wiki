@@ -1,6 +1,6 @@
 # Tone shading
 
-`2007 (college)` · feature 12 of 47 · [← Frosted (blurred) refraction](Feature-Frosted-refraction) · [All features](Features) · [Silhouette edges →](Feature-Silhouette-edges)
+`2007 (college)` · feature 12 of 48 · [← Frosted (blurred) refraction](Feature-Frosted-refraction) · [All features](Features) · [Silhouette edges →](Feature-Silhouette-edges)
 
 Instead of light-to-dark, tone shading goes from a cool colour in the shade to a warm one in the light, the way technical illustrators do. It is the first step away from realism and toward the engraved look.
 

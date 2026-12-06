@@ -1,6 +1,6 @@
 # Texture filtering
 
-`2026` · feature 46 of 47 · [← Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors) · [All features](Features) · [The marble bust (finale) →](Feature-The-marble-bust)
+`2026` · feature 46 of 48 · [← Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors) · [All features](Features) · [Cel shading and ink lines →](Feature-Cel-shading-and-ink-lines)
 
 When a textured floor or wall runs off into the distance, each pixel covers more and more of the picture painted on it: dozens of bricks, a whole patch of bark. Until now my ray tracer looked the texture up at a single point per sample and hoped. In a still that just looks a bit gritty. In a movie it's worse: as the camera moves, the point lands on a different speck every frame, and the far end of the floor shimmers and crawls. Now every lookup knows how much of the texture its pixel covers and averages over that patch, on the CPU and on the GPU.
 
@@ -51,4 +51,4 @@ or for one render, `mray --texture-filter off`, and for a whole movie, `./movie.
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/texture_filter_dolly.ray"><code>texture_filter_dolly.ray</code></a> (the movie) and <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/texture_filter_spheres.ray"><code>texture_filter_spheres.ray</code></a>. The code is in <a href="https://github.com/perplexistential/Verdigray/blob/main/src/texfilter.h"><code>src/texfilter.h</code></a>, <a href="https://github.com/perplexistential/Verdigray/blob/main/src/image_texture.cc"><code>src/image_texture.cc</code></a> and <a href="https://github.com/perplexistential/Verdigray/blob/main/src/procedural_texture.cc"><code>src/procedural_texture.cc</code></a>, and for the GPU <a href="https://github.com/perplexistential/Verdigray/blob/main/src/gpu/shared/texture.h"><code>src/gpu/shared/texture.h</code></a>.
 
 ---
-[← Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors) · [All features](Features) · [The marble bust (finale) →](Feature-The-marble-bust)
+[← Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors) · [All features](Features) · [Cel shading and ink lines →](Feature-Cel-shading-and-ink-lines)

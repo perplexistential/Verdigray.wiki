@@ -1,6 +1,6 @@
 # Fire
 
-`2026` · feature 38 of 47 · [← Lens character](Feature-Lens-character) · [All features](Features) · [The cheetah →](Feature-The-cheetah)
+`2026` · feature 38 of 48 · [← Lens character](Feature-Lens-character) · [All features](Features) · [The cheetah →](Feature-The-cheetah)
 
 My [smoke and steam](Feature-Smoke-steam-and-light-shafts) only took light in. Now it can give light out, like a flame. The bottom of a fire is hot and glows yellow-white; higher up the gas cools to orange, then red, then stops glowing and drifts away as dark smoke. The flames light the logs, the ground and the smoke above them, and in a movie they lick and flicker.
 

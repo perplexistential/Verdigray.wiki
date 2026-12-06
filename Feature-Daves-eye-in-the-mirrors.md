@@ -1,6 +1,6 @@
 # Dave's eye in the mirrors
 
-`2026` · feature 45 of 47 · [← Absorption and mixing paints](Feature-Absorption-and-mixing-paints) · [All features](Features) · [Texture filtering →](Feature-Texture-filtering)
+`2026` · feature 45 of 48 · [← Absorption and mixing paints](Feature-Absorption-and-mixing-paints) · [All features](Features) · [Texture filtering →](Feature-Texture-filtering)
 
 <a href="images/2026/movie_daves_eye_loop.gif"><img src="images/2026/movie_daves_eye_loop.gif" width="480" alt="A veined eye behind a glass cornea, bobbing between framed mirrors while the camera circles it, looping."></a>
 <br><sub>The loop, 5 s, 480 px. <a href="images/2026/movie_daves_eye.mp4">Full-size mp4</a> (640 x 640, 24 fps).</sub>
