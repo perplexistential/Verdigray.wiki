@@ -1,6 +1,6 @@
 # Cel shading and ink lines
 
-`2026` · feature 47 of 48 · [← Texture filtering](Feature-Texture-filtering) · [All features](Features) · [The marble bust (finale) →](Feature-The-marble-bust)
+`2026` · feature 47 of 49 · [← Texture filtering](Feature-Texture-filtering) · [All features](Features) · [Animated characters →](Feature-Animated-characters)
 
 Back in 2007 I gave the ray tracer [tone shading](Feature-Tone-shading) and [silhouette edges](Feature-Silhouette-edges) for my illustration looks. This year I wanted the full cartoon look, the way an animator draws: flat colours, a hard shadow shape, bold outlines. So I built on those 2007 pieces instead of starting over. The tone shading can now snap into a few flat bands, and the edges became ink lines with a width in pixels that work on any shape, including meshes. That matters because the 2007 edges never worked on meshes, and most characters are meshes.
 
@@ -50,4 +50,4 @@ end_material
 Source: <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/cel_shading.ray"><code>cel_shading.ray</code></a> and <a href="https://github.com/perplexistential/Verdigray/blob/main/scenes/cel_bust.ray"><code>cel_bust.ray</code></a>. A banded material wants `ambient 0`, so the bands carry all the shading. All the words are in the [README](https://github.com/perplexistential/Verdigray#cel-shading-and-ink-lines).
 
 ---
-[← Texture filtering](Feature-Texture-filtering) · [All features](Features) · [The marble bust (finale) →](Feature-The-marble-bust)
+[← Texture filtering](Feature-Texture-filtering) · [All features](Features) · [Animated characters →](Feature-Animated-characters)

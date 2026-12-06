@@ -49,6 +49,8 @@
     - [Absorption and mixing paints](Feature-Absorption-and-mixing-paints)
     - [Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors)
     - [Texture filtering](Feature-Texture-filtering)
+    - [Cel shading and ink lines](Feature-Cel-shading-and-ink-lines)
+    - [Animated characters](Feature-Animated-characters)
     - [The marble bust](Feature-The-marble-bust)
 - [New renders (2026)](New-renders-2026)
 - [Copper looks](Copper-looks)

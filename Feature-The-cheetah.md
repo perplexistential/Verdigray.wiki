@@ -1,6 +1,6 @@
 # The cheetah
 
-`2026` · feature 39 of 48 · [← Fire](Feature-Fire) · [All features](Features) · [From Blender →](Feature-From-Blender)
+`2026` · feature 39 of 49 · [← Fire](Feature-Fire) · [All features](Features) · [From Blender →](Feature-From-Blender)
 
 I wanted to know if my renderer could make something abstract, elegant and pretty: a cheetah sitting and looking towards the horizon in Africa. Here it is, high on a rock at golden hour, with the sun low over the acacias and the dry grass lit from behind.
 

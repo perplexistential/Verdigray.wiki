@@ -1,6 +1,6 @@
 # Iridescence
 
-`2026` · feature 36 of 48 · [← Hair and fur](Feature-Hair-and-fur) · [All features](Features) · [Lens character →](Feature-Lens-character)
+`2026` · feature 36 of 49 · [← Hair and fur](Feature-Hair-and-fur) · [All features](Features) · [Lens character →](Feature-Lens-character)
 
 Some colours aren't made by pigment at all. A soap bubble is clear water, and an oil slick is clear oil on a dark puddle, yet both swirl with rainbows that shift as you move your head. The colour comes from thickness. The film is only a few hundred nanometres thick, about the size of a wavelength of light. Light bounces off its top and off its bottom, and the two reflections overlap. Where they line up, a colour gets stronger. Where they cancel, it disappears. Which colour wins depends on how thick the film is and on the angle you look from. This is called thin-film interference. Now my renderer can put such a film on glass, on metal, on plastic and on a clearcoat.
 

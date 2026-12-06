@@ -1,6 +1,6 @@
 # Metamerism
 
-`2026` · feature 43 of 48 · [← Lamps with real spectra](Feature-Lamps-with-real-spectra) · [All features](Features) · [Absorption and mixing paints →](Feature-Absorption-and-mixing-paints)
+`2026` · feature 43 of 49 · [← Lamps with real spectra](Feature-Lamps-with-real-spectra) · [All features](Features) · [Absorption and mixing paints →](Feature-Absorption-and-mixing-paints)
 
 Two surfaces can match under one light and differ under another. You may have seen it with paint that matched in the shop and clashed at home. It happens because the eye (and a camera) adds a whole spectrum up into just three numbers, so different spectra can give the same three. Here are two grey swatches, A on the left and B on the right.
 

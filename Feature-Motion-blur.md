@@ -1,6 +1,6 @@
 # Motion blur
 
-`2007 (college)` · feature 8 of 48 · [← Supersampling (anti-aliasing)](Feature-Supersampling) · [All features](Features) · [Refraction (glass) →](Feature-Refraction)
+`2007 (college)` · feature 8 of 49 · [← Supersampling (anti-aliasing)](Feature-Supersampling) · [All features](Features) · [Refraction (glass) →](Feature-Refraction)
 
 Give an object a movement and it streaks across the picture, like a fast subject on a slow shutter.
 

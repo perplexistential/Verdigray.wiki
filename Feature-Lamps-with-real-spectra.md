@@ -1,6 +1,6 @@
 # Lamps with real spectra
 
-`2026` · feature 42 of 48 · [← Fluorescence](Feature-Fluorescence) · [All features](Features) · [Metamerism →](Feature-Metamerism)
+`2026` · feature 42 of 49 · [← Fluorescence](Feature-Fluorescence) · [All features](Features) · [Metamerism →](Feature-Metamerism)
 
 A lamp gives off a mix of wavelengths, and that mix decides what colour things are. My lights used to be an RGB colour. Now a light can have the spectrum of a real lamp: daylight, a candle, a tungsten bulb, a sodium street light or an old fluorescent tube. Here are the same four balls under four of them, set to the same brightness.
 

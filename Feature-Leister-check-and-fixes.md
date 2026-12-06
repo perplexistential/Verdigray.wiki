@@ -1,6 +1,6 @@
 # Leister check and fixes
 
-`2026` · feature 16 of 48 · [← Speed: threads, adaptive sampling, BVH](Feature-Speed) · [All features](Features) · [Copper colours →](Feature-Copper-colours)
+`2026` · feature 16 of 49 · [← Speed: threads, adaptive sampling, BVH](Feature-Speed) · [All features](Features) · [Copper colours →](Feature-Copper-colours)
 
 In 2026 the engraving code was checked against the equations of Leister's paper. It was mostly right, with four deviations, and the fix made the cross-hatch (lines crossing in two directions) work for the first time.
 
