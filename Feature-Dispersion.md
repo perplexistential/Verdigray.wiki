@@ -6,7 +6,7 @@ Glass bends violet light a little more than red. Usually you can't see it, but a
 
 <table>
 <tr>
-<td valign="top" align="center" width="100%"><a href="images/2026/dispersion-prism.png"><img src="images/2026/dispersion-prism.png" width="800" alt="A triangular glass prism on a grey table. A white beam from a slit in a black card runs along the table into the prism, and two long rainbow bands fan out of it across the table, violet on one edge and red on the other."></a><br><sub>A dense flint prism (SF11-like: index 1.785, Abbe number 25.7). One small lamp shines through a slit in a black card; the prism bends the beam about 65 degrees and spreads it into a rainbow fan. 960x720, 18 s on 8 threads, of which the photon map takes 1.6 s.</sub></td>
+<td valign="top" align="center" width="100%"><a href="images/2026/dispersion-prism.png"><img src="images/2026/dispersion-prism.png" width="800" alt="A triangular glass prism on a grey table. A white beam from a slit in a black card runs along the table into the prism, and two long rainbow bands fan out of it across the table, violet on one edge and red on the other."></a><br><sub>A dense flint prism (SF11-like: index 1.785, Abbe number 25.7). One small lamp shines through a slit in a black card; the prism bends the beam about 65 degrees and spreads it into a rainbow fan. 960x720. Re-rendered with traced caustics.</sub></td>
 </tr>
 </table>
 

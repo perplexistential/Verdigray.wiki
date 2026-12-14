@@ -6,7 +6,7 @@ In [Dave's eye in the mirrors](Feature-Daves-eye-in-the-mirrors) I loved one glo
 
 <table>
 <tr>
-<td valign="top" align="center" width="100%"><a href="images/2026/bloom.png"><img src="images/2026/bloom.png" width="800" alt="Dave's eye in the mirrors, three times. Left: with the Phong highlight of the floor and mirrors switched off, the reflected lamp is a bare white shape with hard edges. Middle: with bloom, the lamp has a soft round blue-white halo. Right: with glare added, spikes of light fan out from the lamp, and a green star shines from the tip of the pyramid in the left mirror."></a><br><sub>Left: the trick switched off, a bare lamp. Middle: bloom. Right: bloom and glare. 480 px each on 8 threads; bloom adds 34 ms, bloom and glare together 130 ms.</sub></td>
+<td valign="top" align="center" width="100%"><a href="images/2026/bloom.png"><img src="images/2026/bloom.png" width="800" alt="Dave's eye in the mirrors, three times. Left: with the Phong highlight of the floor and mirrors switched off, the reflected lamp is a bare white shape with hard edges. Middle: with bloom, the lamp has a soft round blue-white halo. Right: with glare added, spikes of light fan out from the lamp, and a green star shines from the tip of the pyramid in the left mirror."></a><br><sub>Left: bloom off, a bare lamp. Middle: bloom. Right: bloom and glare. Re-rendered with my traced renderer, which only draws glare streaks through a lens or an aperture. This scene has neither, so the right panel matches the middle one.</sub></td>
 </tr>
 </table>
 

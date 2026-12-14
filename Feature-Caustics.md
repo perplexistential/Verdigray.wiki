@@ -6,7 +6,7 @@ Glass and wine bend light. A glass of red wine works like a lens: inside its sha
 
 <table>
 <tr>
-<td valign="top" align="center" width="100%"><a href="images/2026/caustics.png"><img src="images/2026/caustics.png" width="600" alt="A glass of red wine on a pale cloth, lit by two warm lamps behind it. Its two shadows overlap, with red light focused inside them. Bottom: the same scene with caustics off, then on."></a><br><sub>Top: the hero render, 960x720, 33 s on 8 threads. Bottom: caustics off (the shadows are plain dark) and on (12 million photons).</sub></td>
+<td valign="top" align="center" width="100%"><a href="images/2026/caustics.png"><img src="images/2026/caustics.png" width="600" alt="A glass of red wine on a pale cloth, lit by two warm lamps behind it. Its two shadows overlap. Bottom: two smaller renders of the same scene."></a><br><sub>Top: the hero render, 960x720. Re-rendered with traced caustics. I no longer use <code>caustic_photons</code> here, so both bottom panels have caustics on, whatever their labels say.</sub></td>
 </tr>
 </table>
 
